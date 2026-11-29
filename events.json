@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-11-28T22:40:14.160Z",
+  "generated_at": "2026-11-29T04:40:15.631Z",
   "items": [
+    {
+      "fingerprint": "fcd15c48002b36013e5b622b19a0cc65f92718ef",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Namakkal seeks disease-free zone to shield egg exports from bird flu outbreaks in other regions",
+      "url": "https://www.msn.com/en-in/news/other/namakkal-seeks-disease-free-zone-to-shield-egg-exports-from-bird-flu-outbreaks-in-other-regions/ar-AA2irvvh",
+      "published_at": "2026-11-28T17:23:44.000Z",
+      "created_at": "2026-11-29 04:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "da7f1ca7135ffc9442a38806a741600dde4864e5",
       "disease": null,
@@ -16,7 +32,15 @@
       "published_at": "2026-11-28T10:00:00.000Z",
       "created_at": "2026-11-28 22:40:13",
       "ai_at": null,
-      "dup_count": 1
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Celebrity eagle Jackie’s death from bird flu offers window into pandemic",
+          "url": "https://cardswire.usatoday.com/story/news/nation/2026/11/28/celebrity-bald-eagles-death-from-bird-flu-sheds-light-on-epidemic/92994214007/",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-11-28T03:00:00.000Z"
+        }
+      ]
     },
     {
       "fingerprint": "327c522d6bd4e264f8b9abd2eb34abd2db54fb04",
@@ -247,6 +271,22 @@
       "url": "https://www.europesays.com/3404532/",
       "published_at": "2026-11-26T19:07:00.000Z",
       "created_at": "2026-11-27 16:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "e5971e2dea06483768f9020960b5ae9002647488",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Weekly protein report: HPAI outbreaks impact nearly 3.8 million birds across US flocks",
+      "url": "https://www.thepoultrysite.com/articles/rising-new-world-screwworm-cases-heighten-concerns-for-us-cattle-producers",
+      "published_at": "2026-11-26T17:29:00.000Z",
+      "created_at": "2026-11-29 04:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1414,15 +1454,7 @@
       "published_at": "2026-11-21T02:00:00.000Z",
       "created_at": "2026-11-21 16:40:14",
       "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Are wild boar spreading African swine fever to Europe's pig farms?",
-          "url": "https://www.agriland.ie/farming-news/are-wild-boar-spreading-african-swine-fever-to-europes-pig-farms/",
-          "source_id": "bing-world-asf",
-          "published_at": "2026-11-20T18:00:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "6526659e0a257936bcb6fa0581db0db59f1cf474",
@@ -1500,38 +1532,6 @@
       "title": "FMD outbreak could cost 12 000 jobs and lift inflation",
       "url": "https://observer24.com.na/fmd-outbreak-could-cost-12-000-jobs-and-lift-inflation/",
       "published_at": "2026-11-20T19:07:00.000Z",
-      "created_at": "2026-11-21 04:40:15",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "b1987ebfca5e78ab715de11d28a5db3d0775bc24",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Okeechobee Bird Flu Outbreak Forces Cal-Maine to Cull Nearly 1.8 Million Chickens",
-      "url": "https://hoodline.com/2026/11/okeechobee-bird-flu-outbreak-forces-cal-maine-to-cull-nearly-1-8-million-chickens/",
-      "published_at": "2026-11-20T17:09:00.000Z",
-      "created_at": "2026-11-22 22:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "d326c5f26c1e73061cc4c8d0d110342646c9bfe7",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Over 6,200 live animals exported to Mauritius amid FMD outbreaks",
-      "url": "https://www.msn.com/en-xl/money/general/over-6-200-live-animals-exported-to-mauritius-amid-fmd-outbreaks/ar-AA2hTCVz",
-      "published_at": "2026-11-20T17:05:26.000Z",
       "created_at": "2026-11-21 04:40:15",
       "ai_at": null,
       "dup_count": 1
