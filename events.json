@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-11-29T04:40:15.631Z",
+  "generated_at": "2026-11-29T10:40:15.673Z",
   "items": [
     {
       "fingerprint": "fcd15c48002b36013e5b622b19a0cc65f92718ef",
@@ -19,7 +19,7 @@
       "dup_count": 1
     },
     {
-      "fingerprint": "da7f1ca7135ffc9442a38806a741600dde4864e5",
+      "fingerprint": "0eb38c3d87944859cb459594b2d0c290eebb1719",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -28,12 +28,18 @@
       "ai_summary": null,
       "source_id": "bing-world-ai",
       "title": "Celebrity eagle Jackie’s death from bird flu offers window into pandemic",
-      "url": "https://seahawkswire.usatoday.com/story/news/nation/2026/11/28/celebrity-bald-eagles-death-from-bird-flu-sheds-light-on-epidemic/92994214007/",
+      "url": "https://texanswire.usatoday.com/story/news/nation/2026/11/28/celebrity-bald-eagles-death-from-bird-flu-sheds-light-on-epidemic/92994214007/",
       "published_at": "2026-11-28T10:00:00.000Z",
-      "created_at": "2026-11-28 22:40:13",
+      "created_at": "2026-11-29 10:40:13",
       "ai_at": null,
-      "dup_count": 2,
+      "dup_count": 3,
       "dups": [
+        {
+          "title": "Celebrity eagle Jackie’s death from bird flu offers window into pandemic",
+          "url": "https://seahawkswire.usatoday.com/story/news/nation/2026/11/28/celebrity-bald-eagles-death-from-bird-flu-sheds-light-on-epidemic/92994214007/",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-11-28T10:00:00.000Z"
+        },
         {
           "title": "Celebrity eagle Jackie’s death from bird flu offers window into pandemic",
           "url": "https://cardswire.usatoday.com/story/news/nation/2026/11/28/celebrity-bald-eagles-death-from-bird-flu-sheds-light-on-epidemic/92994214007/",
@@ -803,6 +809,22 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "2e2315c2d88463887ec594c8f510202744498da2",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Commercial poultry flock in Wisconsin tests positive for highly pathogenic avian influenza",
+      "url": "https://www.yahoo.com/news/science/articles/commercial-poultry-flock-wisconsin-tests-160724318.html",
+      "published_at": "2026-11-24T08:07:00.000Z",
+      "created_at": "2026-11-29 10:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "f6e4757a80fe6796df53b85f700cb8b499594d46",
       "disease": null,
       "country": null,
@@ -1501,38 +1523,6 @@
       "url": "https://www.yahoo.com/news/us/articles/bird-flu-outbreak-wa-linked-045900123.html",
       "published_at": "2026-11-20T20:59:00.000Z",
       "created_at": "2026-11-22 16:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "da44461c0f639e8a039a5ad96e03bdb18ac5ae92",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-lsd",
-      "title": "Lumpy Skin Disease Suspected Case Confirmed in Ojika Town, Nagasaki Prefecture | 7th Outbreak in the Prefecture and Vaccination Across the Goto Islands",
-      "url": "https://note.com/aoi_jin/n/n3a9eda60fcb6?hl=en",
-      "published_at": "2026-11-20T20:40:00.000Z",
-      "created_at": "2026-11-22 12:40:15",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "008bebd8df18e2802a3222b394859e070f545bf1",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "FMD outbreak could cost 12 000 jobs and lift inflation",
-      "url": "https://observer24.com.na/fmd-outbreak-could-cost-12-000-jobs-and-lift-inflation/",
-      "published_at": "2026-11-20T19:07:00.000Z",
-      "created_at": "2026-11-21 04:40:15",
       "ai_at": null,
       "dup_count": 1
     }
