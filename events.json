@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-11-29T22:40:15.039Z",
+  "generated_at": "2026-11-30T04:40:14.565Z",
   "items": [
     {
       "fingerprint": "994c2b2940146704710748f1c44bf9a3949f1a38",
@@ -67,7 +67,7 @@
       "dup_count": 1
     },
     {
-      "fingerprint": "fcd15c48002b36013e5b622b19a0cc65f92718ef",
+      "fingerprint": "badb932024007f6d76aca715fe58e02a53803127",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -76,11 +76,19 @@
       "ai_summary": null,
       "source_id": "bing-world-ai",
       "title": "Namakkal seeks disease-free zone to shield egg exports from bird flu outbreaks in other regions",
-      "url": "https://www.msn.com/en-in/news/other/namakkal-seeks-disease-free-zone-to-shield-egg-exports-from-bird-flu-outbreaks-in-other-regions/ar-AA2irvvh",
+      "url": "https://www.msn.com/en-in/money/general/namakkal-seeks-disease-free-zone-to-shield-egg-exports-from-bird-flu-outbreaks-in-other-regions/ar-AA2irvvh",
       "published_at": "2026-11-28T17:23:44.000Z",
-      "created_at": "2026-11-29 04:40:13",
+      "created_at": "2026-11-30 04:40:13",
       "ai_at": null,
-      "dup_count": 1
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Namakkal seeks disease-free zone to shield egg exports from bird flu outbreaks in other regions",
+          "url": "https://www.msn.com/en-in/news/other/namakkal-seeks-disease-free-zone-to-shield-egg-exports-from-bird-flu-outbreaks-in-other-regions/ar-AA2irvvh",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-11-28T17:23:44.000Z"
+        }
+      ]
     },
     {
       "fingerprint": "6d2df18bae8ea6acd2bdea136009bdd9630fe027",
@@ -1506,22 +1514,6 @@
       "title": "Foot-and-Mouth Disease Serotype O Detection in Mauritius",
       "url": "https://globalriskatlas.com/en/foot-and-mouth-disease-serotype-o-detection-in-mauritius/",
       "published_at": "2026-11-21T04:28:00.000Z",
-      "created_at": "2026-11-21 16:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "1ef2db230aebddac45b2b74a437212463150d0d4",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Bird flu outbreak in TN’s Cuddalore district; Central team inspects affected poultry farms",
-      "url": "https://www.bizzbuzz.news/national/bird-flu-outbreak-in-tns-cuddalore-district-central-team-inspects-affected-poultry-farms-1416769",
-      "published_at": "2026-11-21T04:05:00.000Z",
       "created_at": "2026-11-21 16:40:14",
       "ai_at": null,
       "dup_count": 1
