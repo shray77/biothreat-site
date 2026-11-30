@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-11-30T12:40:15.803Z",
+  "generated_at": "2026-11-30T14:40:15.089Z",
   "items": [
     {
       "fingerprint": "3bde51f26a332ba993c3f0b00a602302ede278d7",
@@ -95,6 +95,22 @@
       "url": "https://uk.news.yahoo.com/outbreak-bird-flu-commercial-farm-101801502.html",
       "published_at": "2026-11-29T18:18:00.000Z",
       "created_at": "2026-11-30 12:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "262e30ef35c6aab9fb171fb33beb10e0ecad57ed",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "Kenyan farmers seek cheaper livestock vaccines as doses cost about KSh 1,000",
+      "url": "https://dairynews.today/news/kenyan_farmers_seek_cheaper_livestock_vaccines_as_doses_cost_about_ksh_1_000_5270279.html",
+      "published_at": "2026-11-29T16:00:00.000Z",
+      "created_at": "2026-11-30 14:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -199,6 +215,22 @@
       "url": "https://www.asiae.co.kr/en/article/2026112920503492702",
       "published_at": "2026-11-29T03:50:00.000Z",
       "created_at": "2026-11-29 16:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "45b4c645d0233327d4b0aa7bfbac94a44c6674c2",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "Winter Is the Real Season for Fly Control: Lumpy Skin Disease and \"Pre-Outbreak\" Preparedness",
+      "url": "https://note.com/limber_duck9213/n/n3b36f52bf06f?hl=en",
+      "published_at": "2026-11-29T02:24:00.000Z",
+      "created_at": "2026-11-30 14:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1483,38 +1515,6 @@
       "url": "https://usustatesman.com/the-human-role-in-utahs-wildlife-disease-outbreaks/",
       "published_at": "2026-11-22T21:10:00.000Z",
       "created_at": "2026-11-23 18:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "175c6f9b25822359b6f8bf108643356b133d89a1",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Hong Kong Suspends Poultry Imports from Regions Affected by H5N1 Avian Influenza Outbreaks",
-      "url": "https://www.bastillepost.com/global/article/6389345-hong-kong-suspends-poultry-imports-from-regions-affected-by-h5n1-avian-influenza-outbreaks",
-      "published_at": "2026-11-22T20:41:00.000Z",
-      "created_at": "2026-11-23 18:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "c71be482f40cd31075739cba0915163e5b434155",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "95% efficacy: African swine fever vax available soon in PHL",
-      "url": "https://businessmirror.com.ph/2023/02/17/95-efficacy-asf-vax-available-soon-in-phl/",
-      "published_at": "2026-11-22T16:00:00.000Z",
-      "created_at": "2026-11-25 02:40:14",
       "ai_at": null,
       "dup_count": 1
     }
