@@ -1,7 +1,39 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-11-30T14:40:15.089Z",
+  "generated_at": "2026-11-30T16:40:14.596Z",
   "items": [
+    {
+      "fingerprint": "fce1b1df61d6654e006d0767a6515de41cd9ad1f",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Two more outbreaks of deadly bird flu in turkeys and hens near Driffield",
+      "url": "https://www.yorkshirepost.co.uk/news/two-more-outbreaks-of-deadly-bird-flu-in-turkeys-and-hens-near-driffield-9383190",
+      "published_at": "2026-11-30T07:20:00.000Z",
+      "created_at": "2026-11-30 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "26c0e4c5f9c0d68e6413e4cf66fd95c837e7d2c9",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Botswana Tightens Cattle Controls After New Foot-and-Mouth Disease Scare",
+      "url": "https://www.ecofinagency.com/news-agriculture/3011-61314-botswana-tightens-cattle-controls-after-new-foot-and-mouth-disease-scare",
+      "published_at": "2026-11-30T06:31:00.000Z",
+      "created_at": "2026-11-30 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "3bde51f26a332ba993c3f0b00a602302ede278d7",
       "disease": null,
@@ -67,6 +99,30 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "56da6c533b0b8ffada70c226b3b8eb095f051588",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Highly Pathogenic Avian Influenza Confirmed in Polk County",
+      "url": "https://wtaq.com/2026/11/30/highly-pathogenic-avian-influenza-confirmed-in-polk-county/",
+      "published_at": "2026-11-29T23:35:00.000Z",
+      "created_at": "2026-11-30 16:40:13",
+      "ai_at": null,
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Highly pathogenic avian influenza confirmed in Polk County",
+          "url": "https://www.wkow.com/news/state/highly-pathogenic-avian-influenza-confirmed-in-polk-county/article_1e0f215c-81b0-462f-aa4d-5c2f9bdb7795.html",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-11-24T07:37:00.000Z"
+        }
+      ]
+    },
+    {
       "fingerprint": "34d3c2857cb86b234bd781ac60df1aefba911d14",
       "disease": null,
       "country": null,
@@ -99,6 +155,36 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "155e3db309d503c278b4113e72480b2814bd1296",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "P336M swine fever aid falls short, groups say",
+      "url": "https://www.manilatimes.net/2026/11/30/business/top-business/p336m-swine-fever-aid-falls-short-groups-say/2479686",
+      "published_at": "2026-11-29T16:00:00.000Z",
+      "created_at": "2026-11-30 16:40:13",
+      "ai_at": null,
+      "dup_count": 3,
+      "dups": [
+        {
+          "title": "P336M swine fever aid falls short, groups say",
+          "url": "https://www.msn.com/en-ph/news/other/p336m-swine-fever-aid-falls-short-groups-say/ar-AA2iuOE6",
+          "source_id": "bing-world-asf",
+          "published_at": "2026-11-29T13:42:18.000Z"
+        },
+        {
+          "title": "P336M swine fever aid falls short, groups say",
+          "url": "https://www.msn.com/en-ph/news/money/p336m-swine-fever-aid-falls-short-groups-say/ar-AA2iuOE6",
+          "source_id": "bing-world-asf",
+          "published_at": "2026-11-29T13:42:18.000Z"
+        }
+      ]
+    },
+    {
       "fingerprint": "262e30ef35c6aab9fb171fb33beb10e0ecad57ed",
       "disease": null,
       "country": null,
@@ -129,30 +215,6 @@
       "created_at": "2026-11-30 12:40:13",
       "ai_at": null,
       "dup_count": 1
-    },
-    {
-      "fingerprint": "18684aa98c22e2d54eb5daafef3a271abe4dd6c0",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "P336M swine fever aid falls short, groups say",
-      "url": "https://www.msn.com/en-ph/news/other/p336m-swine-fever-aid-falls-short-groups-say/ar-AA2iuOE6",
-      "published_at": "2026-11-29T13:42:18.000Z",
-      "created_at": "2026-11-30 12:40:13",
-      "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "P336M swine fever aid falls short, groups say",
-          "url": "https://www.msn.com/en-ph/news/money/p336m-swine-fever-aid-falls-short-groups-say/ar-AA2iuOE6",
-          "source_id": "bing-world-asf",
-          "published_at": "2026-11-29T13:42:18.000Z"
-        }
-      ]
     },
     {
       "fingerprint": "f9ff061ecc6dfb0e2c7e73b034042cc242726b71",
@@ -353,6 +415,36 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "b153217974d0970cde962b99010ccc3bdc63d1a0",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Philippines approves pork import regionalization with United Kingdom",
+      "url": "https://www.philstar.com/business/2026/11/28/2573076/philippines-approves-pork-import-regionalization-united-kingdom?source=newscura",
+      "published_at": "2026-11-27T16:00:00.000Z",
+      "created_at": "2026-11-30 16:40:13",
+      "ai_at": null,
+      "dup_count": 3,
+      "dups": [
+        {
+          "title": "Philippines approves pork import regionalization with United Kingdom",
+          "url": "https://www.msn.com/en-ph/news/other/philippines-approves-pork-import-regionalization-with-united-kingdom/ar-AA2imEM4",
+          "source_id": "bing-world-asf",
+          "published_at": "2026-11-27T08:00:00.000Z"
+        },
+        {
+          "title": "Philippines approves pork import regionalization with United Kingdom",
+          "url": "https://www.philstar.com/business/2026/11/28/2573076/philippines-approves-pork-import-regionalization-united-kingdom",
+          "source_id": "bing-world-asf",
+          "published_at": "2026-11-27T02:00:00.000Z"
+        }
+      ]
+    },
+    {
       "fingerprint": "3b5ae6adcdc4e128a6e8314d197cfb487e769f84",
       "disease": null,
       "country": null,
@@ -383,30 +475,6 @@
       "created_at": "2026-11-27 22:40:13",
       "ai_at": null,
       "dup_count": 1
-    },
-    {
-      "fingerprint": "c0cbbbb5efa599fc2a2df0c635ba4f1b46d334d4",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Philippines approves pork import regionalization with United Kingdom",
-      "url": "https://www.msn.com/en-ph/news/other/philippines-approves-pork-import-regionalization-with-united-kingdom/ar-AA2imEM4",
-      "published_at": "2026-11-27T08:00:00.000Z",
-      "created_at": "2026-11-28 16:40:13",
-      "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Philippines approves pork import regionalization with United Kingdom",
-          "url": "https://www.philstar.com/business/2026/11/28/2573076/philippines-approves-pork-import-regionalization-united-kingdom",
-          "source_id": "bing-world-asf",
-          "published_at": "2026-11-27T02:00:00.000Z"
-        }
-      ]
     },
     {
       "fingerprint": "5630a5d9fdf676d3688baffb4e2b5755b1295cc4",
@@ -469,6 +537,22 @@
       "url": "https://www.lancashiretelegraph.co.uk/news/26768592.poultry-culled-bird-flu-outbreak-confirmed-farm/",
       "published_at": "2026-11-27T03:17:00.000Z",
       "created_at": "2026-11-27 16:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "e8e1384aa93846d8add799e7584264ee9fe60229",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "DBM releases P336M for hog raisers affected by ASF",
+      "url": "https://www.msn.com/en-ph/money/economy/dbm-releases-p336m-for-hog-raisers-affected-by-asf/ar-AA2imnCU",
+      "published_at": "2026-11-27T02:13:52.000Z",
+      "created_at": "2026-11-30 16:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1097,22 +1181,6 @@
       "dup_count": 1
     },
     {
-      "fingerprint": "f6e4757a80fe6796df53b85f700cb8b499594d46",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Highly pathogenic avian influenza confirmed in Polk County",
-      "url": "https://www.wkow.com/news/state/highly-pathogenic-avian-influenza-confirmed-in-polk-county/article_1e0f215c-81b0-462f-aa4d-5c2f9bdb7795.html",
-      "published_at": "2026-11-24T07:37:00.000Z",
-      "created_at": "2026-11-24 22:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
       "fingerprint": "c2de0d5f6c97cbd93ceca19e2ea924e119164455",
       "disease": null,
       "country": null,
@@ -1366,21 +1434,7 @@
       "published_at": "2026-11-23T09:08:00.000Z",
       "created_at": "2026-11-23 18:40:14",
       "ai_at": null,
-      "dup_count": 3,
-      "dups": [
-        {
-          "title": "France reports bird flu outbreak on farm in north of country",
-          "url": "https://kelo.com/2026/11/23/france-reports-bird-flu-outbreak-on-farm-in-north-of-country/",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-11-23T03:08:00.000Z"
-        },
-        {
-          "title": "France reports bird flu outbreak on farm in north of country",
-          "url": "https://wsau.com/2026/11/23/france-reports-bird-flu-outbreak-on-farm-in-north-of-country/",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-11-23T03:08:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "f4f8a867486935a91b5df48109aeed861e11832c",
@@ -1453,70 +1507,6 @@
           "published_at": "2026-11-23T03:27:00.000Z"
         }
       ]
-    },
-    {
-      "fingerprint": "4529d3c4d087ed79c9c72d84177402b80486fc29",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "More avian flu outbreaks on farms in western Europe",
-      "url": "https://www.wattagnet.com/poultry-meat/diseases-health/avian-influenza/news/16542445/more-avian-flu-outbreaks-on-farms-in-western-europe",
-      "published_at": "2026-11-23T03:19:00.000Z",
-      "created_at": "2026-11-23 18:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "daf59000c4d19d78a45dac11e320f26ea41ed3e2",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "FMD: Understanding the challenges, the road to recovery",
-      "url": "https://observer24.com.na/fmd-understanding-the-challenges-the-road-to-recovery/",
-      "published_at": "2026-11-22T22:19:00.000Z",
-      "created_at": "2026-11-23 10:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "28e5047200732298e34a258af1ca1e46c9c83ec7",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "H5N1 avian influenza case reported in China, in man entering from Vietnam",
-      "url": "https://outbreaknewstoday.substack.com/p/h5n1-avian-influenza-case-reported",
-      "published_at": "2026-11-22T21:42:00.000Z",
-      "created_at": "2026-11-23 18:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "689beb322a32fc9acac8ab93900bf32acfa60b71",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "The human role in Utah’s wildlife disease outbreaks",
-      "url": "https://usustatesman.com/the-human-role-in-utahs-wildlife-disease-outbreaks/",
-      "published_at": "2026-11-22T21:10:00.000Z",
-      "created_at": "2026-11-23 18:40:14",
-      "ai_at": null,
-      "dup_count": 1
     }
   ]
 }
