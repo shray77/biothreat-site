@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-11-30T22:40:14.037Z",
+  "generated_at": "2026-12-01T04:40:15.116Z",
   "items": [
+    {
+      "fingerprint": "59f081a8944ba033acdca364d086b1165a24d516",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "WOAH urges stronger surveillance as bird flu outbreaks rise",
+      "url": "https://www.thepoultrysite.com/news/2026/12/woah-urges-stronger-surveillance-as-bird-flu-outbreaks-rise",
+      "published_at": "2026-11-30T16:00:00.000Z",
+      "created_at": "2026-12-01 04:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "fce1b1df61d6654e006d0767a6515de41cd9ad1f",
       "disease": null,
@@ -1488,22 +1504,6 @@
       "title": "A sharp rise in cases of African swine fever in Poland",
       "url": "https://logos-pres.md/en/news/a-sharp-rise-in-cases-of-african-swine-fever-in-poland/",
       "published_at": "2026-11-23T06:07:00.000Z",
-      "created_at": "2026-11-23 18:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "f3335606de6c50e63dd3ec25a538b81fea1355f8",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Poland reports bird flu outbreak on turkey farm",
-      "url": "https://www.yahoo.com/news/articles/poland-reports-bird-flu-outbreak-112740481.html",
-      "published_at": "2026-11-23T04:06:00.000Z",
       "created_at": "2026-11-23 18:40:14",
       "ai_at": null,
       "dup_count": 1
