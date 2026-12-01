@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-01T16:40:14.735Z",
+  "generated_at": "2026-12-01T20:40:15.134Z",
   "items": [
     {
       "fingerprint": "b30ae12c44fff047e447573a13c1578acfe82405",
@@ -141,6 +141,22 @@
       "url": "https://www.thepoultrysite.com/news/2026/12/woah-urges-stronger-surveillance-as-bird-flu-outbreaks-rise",
       "published_at": "2026-11-30T16:00:00.000Z",
       "created_at": "2026-12-01 04:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "314fe2e4f7e07fbe339d85b164ec4a12cc81a5f6",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "AI to Analyze Necropsy Photos and Block Unsanitized Vehicles in Livestock Disease Prevention Shift",
+      "url": "https://news.jkn.co.kr/editions/english/post/1135919",
+      "published_at": "2026-11-30T14:24:00.000Z",
+      "created_at": "2026-12-01 20:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1477,22 +1493,6 @@
       "source_id": "bing-world-ai",
       "title": "Poland reports first bird flu outbreak in six months",
       "url": "https://www.thepoultrysite.com/news/2026/11/poland-reports-first-bird-flu-outbreak-in-six-months",
-      "published_at": "2026-11-23T16:00:00.000Z",
-      "created_at": "2026-11-24 08:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "fdc78f5542fbc8fe59416b4f992a40fb31370e3e",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Farming News - Poultry producers urged to review outbreak plans as avian influenza cases increase",
-      "url": "https://farming.co.uk/news/poultry-producers-urged-to-review-outbreak-plans-as-avian-influenza-cases-increase-",
       "published_at": "2026-11-23T16:00:00.000Z",
       "created_at": "2026-11-24 08:40:14",
       "ai_at": null,
