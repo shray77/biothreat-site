@@ -1,7 +1,53 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-01T04:40:15.116Z",
+  "generated_at": "2026-12-01T10:40:13.973Z",
   "items": [
+    {
+      "fingerprint": "15bb7b6692b5f976bebd2e041851f2da7c37e0d2",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Outbreak of foot-and-mouth disease case",
+      "url": "https://www.msn.com/en-us/news/other/outbreak-of-foot-and-mouth-disease-case/ar-AA2iBoM3",
+      "published_at": "2026-11-30T22:46:01.000Z",
+      "created_at": "2026-12-01 10:40:13",
+      "ai_at": null,
+      "dup_count": 3,
+      "dups": [
+        {
+          "title": "Outbreak of foot-and-mouth disease case",
+          "url": "https://www.msn.com/en-us/money/general/outbreak-of-foot-and-mouth-disease-case/ar-AA2iwVVz",
+          "source_id": "bing-world-fmd",
+          "published_at": "2026-11-30T02:48:59.000Z"
+        },
+        {
+          "title": "Outbreak of foot-and-mouth disease case",
+          "url": "https://www.msn.com/en-us/news/other/outbreak-of-foot-and-mouth-disease-case/ar-AA2iwVVz",
+          "source_id": "bing-world-fmd",
+          "published_at": "2026-11-30T02:48:59.000Z"
+        }
+      ]
+    },
+    {
+      "fingerprint": "9f50422134460cfe1f5cd7f910b621e07ddb94b2",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Agra prepares for prolonged FMD impact",
+      "url": "https://observer24.com.na/agra-prepares-for-prolonged-fmd-impact/",
+      "published_at": "2026-11-30T22:02:00.000Z",
+      "created_at": "2026-12-01 10:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "59f081a8944ba033acdca364d086b1165a24d516",
       "disease": null,
@@ -49,30 +95,6 @@
       "created_at": "2026-11-30 16:40:13",
       "ai_at": null,
       "dup_count": 1
-    },
-    {
-      "fingerprint": "7aaf7de2a4f04dab46b3ffac5968e0f7756c5e18",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Outbreak of foot-and-mouth disease case",
-      "url": "https://www.msn.com/en-us/money/general/outbreak-of-foot-and-mouth-disease-case/ar-AA2iwVVz",
-      "published_at": "2026-11-30T02:48:59.000Z",
-      "created_at": "2026-11-30 22:40:13",
-      "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Outbreak of foot-and-mouth disease case",
-          "url": "https://www.msn.com/en-us/news/other/outbreak-of-foot-and-mouth-disease-case/ar-AA2iwVVz",
-          "source_id": "bing-world-fmd",
-          "published_at": "2026-11-30T02:48:59.000Z"
-        }
-      ]
     },
     {
       "fingerprint": "3da3940aff2c15ee402b7b8020909685f1c960f6",
@@ -989,6 +1011,22 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "3affe35bc5402e55d33c800493c78239c416140f",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird flu outbreak in Washington state dairies is linked to virus transmitted from Idaho",
+      "url": "https://www.rexburgstandardjournal.com/news/local/bird-flu-outbreak-in-washington-state-dairies-is-linked-to-virus-transmitted-from-idaho/article_81464b3e-2c46-4fdf-b077-40eadf5e8fe2.html",
+      "published_at": "2026-11-25T10:55:00.000Z",
+      "created_at": "2026-12-01 10:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "4cc1736c15548ef73f821974f2fa700e82c9eb0f",
       "disease": null,
       "country": null,
@@ -1456,54 +1494,6 @@
       "title": "France reports bird flu outbreak on farm in north of country",
       "url": "https://www.aol.com/articles/france-reports-bird-flu-outbreak-170809000.html",
       "published_at": "2026-11-23T09:08:00.000Z",
-      "created_at": "2026-11-23 18:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "f4f8a867486935a91b5df48109aeed861e11832c",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Avian Influenza: Prevention and Verification Methods at Home | Safety of Chicken and Eggs and What to Do If You Find a Dead Wild Bird",
-      "url": "https://note.com/serene_swan2233/n/n4ebd9a7f3603?hl=en",
-      "published_at": "2026-11-23T08:36:00.000Z",
-      "created_at": "2026-11-24 14:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "0c2088099aceae3cabd69498a508cd4f6c8ed081",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Japan confirms central region's first bird flu outbreak of season",
-      "url": "https://thepeninsulaqatar.com/article/23/11/2026/japan-confirms-central-regions-first-bird-flu-outbreak-of-season",
-      "published_at": "2026-11-23T06:14:00.000Z",
-      "created_at": "2026-11-23 18:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "bb4670754786ee4446f938d7ea29cae88950ca14",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "A sharp rise in cases of African swine fever in Poland",
-      "url": "https://logos-pres.md/en/news/a-sharp-rise-in-cases-of-african-swine-fever-in-poland/",
-      "published_at": "2026-11-23T06:07:00.000Z",
       "created_at": "2026-11-23 18:40:14",
       "ai_at": null,
       "dup_count": 1
