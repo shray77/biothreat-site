@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-02T06:40:14.762Z",
+  "generated_at": "2026-12-02T16:40:14.350Z",
   "items": [
+    {
+      "fingerprint": "f31bd955e3c3b0c34e399f4d7e19202a70640d45",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "ANSA: new cases of African swine fever and rabies",
+      "url": "https://logos-pres.md/en/news/ansa-new-cases-of-african-swine-fever-and-rabies/",
+      "published_at": "2026-12-02T06:01:00.000Z",
+      "created_at": "2026-12-02 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "98dfac96114f892f502c56fab0463ee0c50dcd8a",
       "disease": null,
@@ -1471,22 +1487,6 @@
       "url": "https://www.yahoo.com/news/science/articles/commercial-poultry-flock-wisconsin-tests-160724318.html",
       "published_at": "2026-11-24T08:07:00.000Z",
       "created_at": "2026-11-29 10:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "c2de0d5f6c97cbd93ceca19e2ea924e119164455",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Avian influenza remains a threat to South Africa’s poultry industry",
-      "url": "https://www.foodagribusiness.world/poultry/avian-influenza-remains-a-threat-to-south-africa-s-poultry-industry",
-      "published_at": "2026-11-24T05:43:00.000Z",
-      "created_at": "2026-11-24 14:40:14",
       "ai_at": null,
       "dup_count": 1
     }
