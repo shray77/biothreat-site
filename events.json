@@ -1,7 +1,39 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-02T16:40:14.350Z",
+  "generated_at": "2026-12-02T20:40:15.053Z",
   "items": [
+    {
+      "fingerprint": "6489da040ef59aa9199cf4ccf71501aca22dc27b",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Second person tests positive for bird flu in Oregon as outbreak grows",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/bird-flu-h5n1-oregon-washington",
+      "published_at": "2026-12-02T06:45:00.000Z",
+      "created_at": "2026-12-02 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "a787b1f7a5adc4f1077202659f25da70a374c893",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird Flu Outbreak At Govt Poultry Farm In Chhattisgarh; Surveillance Intensified",
+      "url": "https://www.etvbharat.com/en/state/bird-flu-outbreak-at-govt-poultry-farm-in-chhattisgarh-enn26120205412",
+      "published_at": "2026-12-02T06:29:00.000Z",
+      "created_at": "2026-12-02 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "f31bd955e3c3b0c34e399f4d7e19202a70640d45",
       "disease": null,
@@ -15,6 +47,22 @@
       "url": "https://logos-pres.md/en/news/ansa-new-cases-of-african-swine-fever-and-rabies/",
       "published_at": "2026-12-02T06:01:00.000Z",
       "created_at": "2026-12-02 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "dd426049731971710873c66315c81d45be427a43",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird flu outbreak reported at govt poultry farm in Chhattisgarh; surveillance intensified",
+      "url": "https://www.msn.com/en-in/news/other/bird-flu-outbreak-reported-at-govt-poultry-farm-in-chhattisgarh-surveillance-intensified/ar-AA2iGLMB",
+      "published_at": "2026-12-02T05:32:22.000Z",
+      "created_at": "2026-12-02 20:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -406,15 +454,7 @@
       "published_at": "2026-11-29T23:35:00.000Z",
       "created_at": "2026-11-30 16:40:13",
       "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Highly pathogenic avian influenza confirmed in Polk County",
-          "url": "https://www.wkow.com/news/state/highly-pathogenic-avian-influenza-confirmed-in-polk-county/article_1e0f215c-81b0-462f-aa4d-5c2f9bdb7795.html",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-11-24T07:37:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "34d3c2857cb86b234bd781ac60df1aefba911d14",
@@ -1455,38 +1495,6 @@
       "url": "https://en.mercopress.com/2026/11/25/falklands-outbreak-of-avian-influenza-among-gentoo-penguins",
       "published_at": "2026-11-24T15:59:00.000Z",
       "created_at": "2026-11-25 14:40:15",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "6198d6e856a1761c18fc6d25c17e3e1ac0933da1",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Wisconsin Reports New Avian Influenza Outbreak",
-      "url": "https://wisconsinagconnection.com/news/wisconsin-reports-new-avian-influenza-outbreak",
-      "published_at": "2026-11-24T15:59:00.000Z",
-      "created_at": "2026-11-25 14:40:15",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "2e2315c2d88463887ec594c8f510202744498da2",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Commercial poultry flock in Wisconsin tests positive for highly pathogenic avian influenza",
-      "url": "https://www.yahoo.com/news/science/articles/commercial-poultry-flock-wisconsin-tests-160724318.html",
-      "published_at": "2026-11-24T08:07:00.000Z",
-      "created_at": "2026-11-29 10:40:13",
       "ai_at": null,
       "dup_count": 1
     }
