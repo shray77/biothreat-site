@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-03T02:40:15.006Z",
+  "generated_at": "2026-12-03T10:40:14.315Z",
   "items": [
+    {
+      "fingerprint": "5d83e6d07ca177070182d0437084d91835b78d89",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird flu outbreak reported at govt poultry farm in Chhattisgarh",
+      "url": "https://nagalandpost.com/bird-flu-outbreak-reported-at-govt-poultry-farm-in-chhattisgarh/",
+      "published_at": "2026-12-02T16:00:00.000Z",
+      "created_at": "2026-12-03 10:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "0457a2926decb6c3f7a574fd8e616c7352a52a1a",
       "disease": null,
@@ -1479,22 +1495,6 @@
       "url": "https://www.namibiansun.com/local-news/crunch-time-as-meatco-offers-staff-voluntary-exits-nmh022470-1-27647",
       "published_at": "2026-11-24T16:06:00.000Z",
       "created_at": "2026-11-25 02:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "f73077ac695869dbee0955065cb2b1e508938bad",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Avian Influenza Outbreak Reported in Portugal",
-      "url": "https://www.poultrymed.com/ID-Eng-Port251126",
-      "published_at": "2026-11-24T15:59:00.000Z",
-      "created_at": "2026-11-25 20:40:13",
       "ai_at": null,
       "dup_count": 1
     }
