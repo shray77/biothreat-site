@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-03T16:40:14.394Z",
+  "generated_at": "2026-12-03T18:40:14.358Z",
   "items": [
     {
       "fingerprint": "143cc64ddb4866f0d2baf8342177343e0e381588",
@@ -31,6 +31,22 @@
       "url": "https://pravdareport.com/news/world/175442-canada-grocery-prices-forecast/",
       "published_at": "2026-12-03T04:58:00.000Z",
       "created_at": "2026-12-03 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "db4e54055faca18ff0d601521e42152f670bd2f6",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "France on high alert, after ASF found close to border",
+      "url": "https://www.pig-world.co.uk/news/france-on-high-alert-after-asf-found-close-to-border.html",
+      "published_at": "2026-12-03T04:57:00.000Z",
+      "created_at": "2026-12-03 18:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -163,6 +179,22 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "6abda9f81f4ee12eddac4c7c3fadcda82d94751f",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Spain reports new swine fever cases as crisis threatens exports",
+      "url": "https://businessmirror.com.ph/2025/12/03/spain-reports-new-swine-fever-cases-as-crisis-threatens-exports/",
+      "published_at": "2026-12-02T16:00:00.000Z",
+      "created_at": "2026-12-03 18:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "9178266cce522d8022ab313604bd7d15bdccfd19",
       "disease": null,
       "country": null,
@@ -287,6 +319,22 @@
       "url": "https://www.msn.com/en-in/news/other/bird-flu-outbreak-reported-at-govt-poultry-farm-in-chhattisgarh-surveillance-intensified/ar-AA2iGLMB",
       "published_at": "2026-12-02T05:32:22.000Z",
       "created_at": "2026-12-02 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "988e552a31bafa797037a3a513c3fd2515346e77",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "[Food &#215; SCM #2] Chinese Pigs and Japanese Hamburgers",
+      "url": "https://note.com/v_scm/n/n2a07f78b6c6c?hl=en",
+      "published_at": "2026-12-02T01:04:00.000Z",
+      "created_at": "2026-12-03 18:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1447,54 +1495,6 @@
       "url": "https://economist.com.na/government-establishes-%c7%81kharas-containment-zone-to-eradicate-fmd/",
       "published_at": "2026-11-25T16:00:00.000Z",
       "created_at": "2026-11-27 22:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "f7235dd2c8bc0532e1ad142eb4e9ec9924c28679",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Sapa warns bird flu vaccination delays leave poultry sector exposed",
-      "url": "https://www.bizcommunity.com/article/sapa-warns-bird-flu-vaccination-delays-leave-poultry-sector-exposed-417899a",
-      "published_at": "2026-11-25T16:00:00.000Z",
-      "created_at": "2026-11-26 08:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "eca58c4fb48c0279631c60657476d9b268e10ae8",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Romanian farmers lose €30 per pig as ASF continues to hit production",
-      "url": "https://www.foodagribusiness.world/pigs/romanian-farmers-lose-30-per-pig-as-asf-continues-to-hit-production",
-      "published_at": "2026-11-25T16:00:00.000Z",
-      "created_at": "2026-11-26 08:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "d367b1b59878fac7e3cfb654774dab2dc3504887",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "African swine fever forces cull of 11,357 pigs in 41 outbreaks in Vietnam's Nghe An this year",
-      "url": "https://www.efeedlink.com/articles/african-swine-fever-forces-cull-of-11-357-pigs-in-41-outbreaks-in-vietnams-nghe-an-this-year",
-      "published_at": "2026-11-25T16:00:00.000Z",
-      "created_at": "2026-11-26 08:40:13",
       "ai_at": null,
       "dup_count": 1
     }
