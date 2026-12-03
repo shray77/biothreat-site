@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-02T20:40:15.053Z",
+  "generated_at": "2026-12-03T02:40:15.006Z",
   "items": [
+    {
+      "fingerprint": "0457a2926decb6c3f7a574fd8e616c7352a52a1a",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Red Deer County breeder loses flock in bird flu outbreak linked to Sask. show",
+      "url": "https://www.townandcountrytoday.com/agriupdate/red-deer-county-breeder-loses-flock-in-bird-flu-outbreak-linked-to-sask-show-13086487",
+      "published_at": "2026-12-02T09:01:00.000Z",
+      "created_at": "2026-12-03 02:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "6489da040ef59aa9199cf4ccf71501aca22dc27b",
       "disease": null,
@@ -1479,22 +1495,6 @@
       "url": "https://www.poultrymed.com/ID-Eng-Port251126",
       "published_at": "2026-11-24T15:59:00.000Z",
       "created_at": "2026-11-25 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "663f8a41d4e98fe9d4e5a429744e9b8d8d953d7a",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Falklands, outbreak of avian influenza among Gentoo Penguins",
-      "url": "https://en.mercopress.com/2026/11/25/falklands-outbreak-of-avian-influenza-among-gentoo-penguins",
-      "published_at": "2026-11-24T15:59:00.000Z",
-      "created_at": "2026-11-25 14:40:15",
       "ai_at": null,
       "dup_count": 1
     }
