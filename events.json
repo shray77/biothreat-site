@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-03T18:40:14.358Z",
+  "generated_at": "2026-12-04T00:40:14.967Z",
   "items": [
     {
       "fingerprint": "143cc64ddb4866f0d2baf8342177343e0e381588",
@@ -51,7 +51,7 @@
       "dup_count": 1
     },
     {
-      "fingerprint": "6a82fb8e6af752744d86500bb04ae9aecc6fa1f2",
+      "fingerprint": "ca37430549a41e260226d26b9ba63a3434d84a6a",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -59,10 +59,34 @@
       "verdict": null,
       "ai_summary": null,
       "source_id": "bing-world-ai",
-      "title": "Multiple Bird Flu Outbreaks Detected In India: What People In Kerala, Tamil Nadu And Chhattisgarh Need To Know",
-      "url": "https://www.ndtv.com/health/multiple-bird-flu-outbreaks-detected-in-india-what-people-in-kerala-tamil-nadu-and-chhattisgarh-need-to-know-12412478",
-      "published_at": "2026-12-03T03:44:00.000Z",
-      "created_at": "2026-12-03 16:40:13",
+      "title": "Multiple bird flu outbreaks detected in India: What people in Kerala, Tamil Nadu and Chhattisgarh need to know",
+      "url": "https://www.msn.com/en-in/health/general/multiple-bird-flu-outbreaks-detected-in-india-what-people-in-kerala-tamil-nadu-and-chhattisgarh-need-to-know/ar-AA2iMeMa",
+      "published_at": "2026-12-03T03:44:59.000Z",
+      "created_at": "2026-12-04 00:40:13",
+      "ai_at": null,
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Multiple Bird Flu Outbreaks Detected In India: What People In Kerala, Tamil Nadu And Chhattisgarh Need To Know",
+          "url": "https://www.ndtv.com/health/multiple-bird-flu-outbreaks-detected-in-india-what-people-in-kerala-tamil-nadu-and-chhattisgarh-need-to-know-12412478",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-03T03:44:00.000Z"
+        }
+      ]
+    },
+    {
+      "fingerprint": "ab736b1039b4c0d10da7bed52b7b341775677e69",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird Flu Outbreaks in Three States: Andaman and Nicobar Administration Advises Against Import of Live Poultry from Affected Areas",
+      "url": "https://nicobartimes.com/local-news/bird-flu-outbreaks-in-three-states-andaman-and-nicobar-administration-advises-against-poultry-imports-from-affected-areas/",
+      "published_at": "2026-12-03T02:25:00.000Z",
+      "created_at": "2026-12-04 00:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1463,38 +1487,6 @@
       "url": "https://www.philstar.com/the-freeman/cebu-news/2026/11/27/2572983/capitol-widens-asf-surveillance-samboan",
       "published_at": "2026-11-26T02:00:00.000Z",
       "created_at": "2026-11-26 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "137db151e87b341c26528c407d9824f7b16bf925",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Hong Kong Suspends Poultry Imports from Korea Due to H5N1 and H5N9 Avian Influenza Outbreaks",
-      "url": "https://www.bastillepost.com/global/article/6399964-hong-kong-suspends-poultry-imports-from-korea-due-to-h5n1-and-h5n9-avian-influenza-outbreaks",
-      "published_at": "2026-11-25T20:25:00.000Z",
-      "created_at": "2026-11-26 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "fe2df5dda8c26c6d3e2f5f3aebf822a8fe94a55e",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Government establishes ǁKharas containment zone to eradicate FMD",
-      "url": "https://economist.com.na/government-establishes-%c7%81kharas-containment-zone-to-eradicate-fmd/",
-      "published_at": "2026-11-25T16:00:00.000Z",
-      "created_at": "2026-11-27 22:40:13",
       "ai_at": null,
       "dup_count": 1
     }
