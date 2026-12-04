@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-04T14:40:15.615Z",
+  "generated_at": "2026-12-04T16:40:14.653Z",
   "items": [
     {
       "fingerprint": "b3ae8c39d820925465d94755e1bd7a0e9b420b6a",
@@ -31,6 +31,38 @@
       "url": "https://www.indiatoday.in/opinion/story/india-livestock-vaccine-sovereignty-icar-lumpy-skin-disease-african-swine-fever-bird-flu-fmd-vaccine-3053967-2026-12-04",
       "published_at": "2026-12-04T04:29:00.000Z",
       "created_at": "2026-12-04 14:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "5ecb8d2ae1a199a52fc67a702ad572c22978ab38",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Guindy Children's Park to remain closed following confirmed bird flu outbreak",
+      "url": "https://www.msn.com/en-in/news/other/guindy-children-s-park-to-remain-closed-following-confirmed-bird-flu-outbreak/ar-AA2iRojC",
+      "published_at": "2026-12-04T03:52:59.000Z",
+      "created_at": "2026-12-04 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "2dca0968d36b107b518792bf33877b9fda38f42d",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird flu outbreak recorded across India: Key symptoms and safety rules for chicken and eggs",
+      "url": "https://www.cnbctv18.com/india/bird-flu-outbreak-recorded-across-india-key-symptoms-and-safety-rules-for-chicken-and-eggs-20048423.htm",
+      "published_at": "2026-12-04T02:59:00.000Z",
+      "created_at": "2026-12-04 16:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1457,38 +1489,6 @@
           "published_at": "2026-11-26T13:59:00.000Z"
         }
       ]
-    },
-    {
-      "fingerprint": "8ff8c5037662f1c624d74bef60fc76425e4fd2f8",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Le&#243;n Zoo temporarily closes after bird flu outbreak spreads to mammals",
-      "url": "https://mexiconewsdaily.com/news/leon-zoo-closes-bird-flu-outbreak-mammals/",
-      "published_at": "2026-11-26T12:22:00.000Z",
-      "created_at": "2026-11-27 02:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "d61db6c027e1de2bdb49a5f3871ef5c9c7b876c0",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "African Swine Fever: French Riviera on Alert After Outbreak in Neighboring Italy",
-      "url": "https://www.nicematin.com/en/community/african-swine-fever-french-riviera-on-alert-after-outbreak-in-neighboring-italy-10768898",
-      "published_at": "2026-11-26T10:08:00.000Z",
-      "created_at": "2026-11-27 08:40:13",
-      "ai_at": null,
-      "dup_count": 1
     }
   ]
 }
