@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-04T00:40:14.967Z",
+  "generated_at": "2026-12-04T06:40:14.916Z",
   "items": [
     {
       "fingerprint": "143cc64ddb4866f0d2baf8342177343e0e381588",
@@ -167,6 +167,22 @@
       "url": "https://www.bastillepost.com/global/article/6421217-hong-kong-suspends-poultry-imports-from-germany-due-to-h5n1-avian-influenza-outbreaks",
       "published_at": "2026-12-02T20:27:00.000Z",
       "created_at": "2026-12-03 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "ccb7435c4f141562a2fbb558e9577749eecbac9c",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Oregon Confirms Second Human H5N1 Avian Influenza Case Tied to Dairy Cattle Outbreak",
+      "url": "https://casrai.org/news/oregon-confirms-second-human-h5n1-bird-flu-case-2026",
+      "published_at": "2026-12-02T20:00:00.000Z",
+      "created_at": "2026-12-04 06:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1470,22 +1486,6 @@
       "title": "‘Disaster’ unfolding as Sydney fire ant outbreak partly blamed on ignored biosecurity recommendations",
       "url": "https://www.theguardian.com/australia-news/2026/nov/27/sydney-fire-ants-outbreak-biosecurity-experts-ignored",
       "published_at": "2026-11-26T06:00:00.000Z",
-      "created_at": "2026-11-26 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "9d81abb3bc68b41ffb68df5ae1414b8f86aa319e",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Capitol widens ASF surveillance in Samboan",
-      "url": "https://www.philstar.com/the-freeman/cebu-news/2026/11/27/2572983/capitol-widens-asf-surveillance-samboan",
-      "published_at": "2026-11-26T02:00:00.000Z",
       "created_at": "2026-11-26 20:40:13",
       "ai_at": null,
       "dup_count": 1
