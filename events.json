@@ -1,7 +1,55 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-05T08:40:15.107Z",
+  "generated_at": "2026-12-05T14:40:15.295Z",
   "items": [
+    {
+      "fingerprint": "342e890d3e375f50322a00d354a98a02d38e1441",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Japan confirms 1st bird flu outbreak in Kyushu",
+      "url": "https://egyptian-gazette.com/world/japan-confirms-1st-bird-flu-outbreak-in-kyushu/",
+      "published_at": "2026-12-05T03:25:00.000Z",
+      "created_at": "2026-12-05 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "f34adad929b69544f6c18b7b87d8db95d20bd9da",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Japan's Kyushu region confirms first bird flu outbreak",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/japan039s-kyushu-region-confirms-first-bird-flu-outbreak",
+      "published_at": "2026-12-04T20:30:00.000Z",
+      "created_at": "2026-12-05 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "b1ab036fd85588a61913003dfda522e1be4e7092",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Japan confirms first bird flu outbreak in Kyushu this season, seventh nationwide",
+      "url": "https://www.malaymail.com/news/world/2026/12/05/japan-confirms-first-bird-flu-outbreak-in-kyushu-this-season-seventh-nationwide/246088",
+      "published_at": "2026-12-04T18:46:00.000Z",
+      "created_at": "2026-12-05 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "7bb509a2d9985ba7be57ab6ddae08779f8143890",
       "disease": null,
@@ -1322,19 +1370,13 @@
       "published_at": "2026-11-27T16:00:00.000Z",
       "created_at": "2026-11-30 16:40:13",
       "ai_at": null,
-      "dup_count": 3,
+      "dup_count": 2,
       "dups": [
         {
           "title": "Philippines approves pork import regionalization with United Kingdom",
           "url": "https://www.msn.com/en-ph/news/other/philippines-approves-pork-import-regionalization-with-united-kingdom/ar-AA2imEM4",
           "source_id": "bing-world-asf",
           "published_at": "2026-11-27T08:00:00.000Z"
-        },
-        {
-          "title": "Philippines approves pork import regionalization with United Kingdom",
-          "url": "https://www.philstar.com/business/2026/11/28/2573076/philippines-approves-pork-import-regionalization-united-kingdom",
-          "source_id": "bing-world-asf",
-          "published_at": "2026-11-27T02:00:00.000Z"
         }
       ]
     },
@@ -1447,38 +1489,6 @@
       "url": "https://www.msn.com/en-ph/money/economy/dbm-releases-p336m-for-hog-raisers-affected-by-asf/ar-AA2imnCU",
       "published_at": "2026-11-27T02:13:52.000Z",
       "created_at": "2026-11-30 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "9fcb2c876397df6f6b0c8d4382be46b0fbe8b2dc",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Over 22,800 birds to be culled following bird flu outbreaks in Poland",
-      "url": "https://english.news.cn/20261127/d52b088dafe64b27818d46ba787cb069/c.html",
-      "published_at": "2026-11-27T00:39:00.000Z",
-      "created_at": "2026-11-27 16:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "ae0ff9957bdd119e0e515e4f38d5da3dd6384174",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Progress made on FMD as Gauteng outbreaks fall by 92%",
-      "url": "https://www.citizen.co.za/news/progress-made-on-fmd-as-gauteng-outbreaks-fall-by-92/",
-      "published_at": "2026-11-26T21:20:00.000Z",
-      "created_at": "2026-11-27 08:40:13",
       "ai_at": null,
       "dup_count": 1
     }
