@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-05T04:40:14.459Z",
+  "generated_at": "2026-12-05T08:40:15.107Z",
   "items": [
     {
       "fingerprint": "7bb509a2d9985ba7be57ab6ddae08779f8143890",
@@ -19,7 +19,7 @@
       "dup_count": 1
     },
     {
-      "fingerprint": "45b94c28c5e3f521b1bb618a8846579abdf1779c",
+      "fingerprint": "a9e3de85141023623fcda0c5c613b1b012d971d0",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -28,11 +28,19 @@
       "ai_summary": null,
       "source_id": "bing-world-ai",
       "title": "Oregon confirmed a human bird flu case tied to a Morrow County dairy outbreak",
-      "url": "https://www.msn.com/en-us/news/other/oregon-confirmed-a-human-bird-flu-case-tied-to-a-morrow-county-dairy-outbreak/ar-AA2iSxqU",
+      "url": "https://www.msn.com/en-us/money/general/oregon-confirmed-a-human-bird-flu-case-tied-to-a-morrow-county-dairy-outbreak/ar-AA2iSxqU",
       "published_at": "2026-12-04T13:25:00.000Z",
-      "created_at": "2026-12-05 04:40:13",
+      "created_at": "2026-12-05 08:40:13",
       "ai_at": null,
-      "dup_count": 1
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Oregon confirmed a human bird flu case tied to a Morrow County dairy outbreak",
+          "url": "https://www.msn.com/en-us/news/other/oregon-confirmed-a-human-bird-flu-case-tied-to-a-morrow-county-dairy-outbreak/ar-AA2iSxqU",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-04T13:25:00.000Z"
+        }
+      ]
     },
     {
       "fingerprint": "0d6433b7645ea9d54ece248ddd4f90073a43d3fe",
@@ -1467,22 +1475,6 @@
       "verdict": null,
       "ai_summary": null,
       "source_id": "bing-world-asf",
-      "title": "Progress made on FMD as Gauteng outbreaks fall by 92%",
-      "url": "https://www.citizen.co.za/news/progress-made-on-fmd-as-gauteng-outbreaks-fall-by-92/",
-      "published_at": "2026-11-26T21:20:00.000Z",
-      "created_at": "2026-11-27 08:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "5a6e6e7d25b588b039a355830d4dc0d701f20e7d",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
       "title": "Progress made on FMD as Gauteng outbreaks fall by 92%",
       "url": "https://www.citizen.co.za/news/progress-made-on-fmd-as-gauteng-outbreaks-fall-by-92/",
       "published_at": "2026-11-26T21:20:00.000Z",
