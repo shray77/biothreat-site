@@ -1,7 +1,39 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-06T08:40:15.111Z",
+  "generated_at": "2026-12-06T20:40:14.129Z",
   "items": [
+    {
+      "fingerprint": "4cce2adf2db5dd374ea861146c6878a54eb534f1",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Namibia’s Savanna Beef posts $4.6mn interim loss as disease outbreak threatens export recovery",
+      "url": "https://www.intellinews.com/namibias-savanna-beef-posts-4-6mn-interim-loss-as-disease-outbreak-threatens-export-recovery/",
+      "published_at": "2026-12-06T08:26:00.000Z",
+      "created_at": "2026-12-06 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "db3221b01772ac2696b8ea63d81975558f5821ed",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Administrator Declares Pig Farm at Lal Pahar, Chouldari, Epicentre of African Swine Fever Outbreak",
+      "url": "https://andamansheekha.com/167526/",
+      "published_at": "2026-12-05T16:01:00.000Z",
+      "created_at": "2026-12-06 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "27cf988e476d29fd1b5f292d3ed9a81e3c42b706",
       "disease": null,
@@ -1450,15 +1482,7 @@
       "published_at": "2026-11-27T16:00:00.000Z",
       "created_at": "2026-11-30 16:40:13",
       "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Philippines approves pork import regionalization with United Kingdom",
-          "url": "https://www.msn.com/en-ph/news/other/philippines-approves-pork-import-regionalization-with-united-kingdom/ar-AA2imEM4",
-          "source_id": "bing-world-asf",
-          "published_at": "2026-11-27T08:00:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "3b5ae6adcdc4e128a6e8314d197cfb487e769f84",
@@ -1472,22 +1496,6 @@
       "title": "Confirmation of African Swine Fever on a farm in Lithuania",
       "url": "https://globalriskatlas.com/en/confirmation-of-african-swine-fever-on-a-farm-in-lithuania/",
       "published_at": "2026-11-27T12:31:00.000Z",
-      "created_at": "2026-11-27 22:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "3a264faa4b343f0e87cfe60fdb18cabc1452d526",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "€3.5m in compensation approved for livestock workers",
-      "url": "https://cyprus-mail.com/2026/11/27/e3-5m-in-compensation-approved-for-livestock-workers",
-      "published_at": "2026-11-27T08:32:00.000Z",
       "created_at": "2026-11-27 22:40:13",
       "ai_at": null,
       "dup_count": 1
