@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-05T18:40:14.627Z",
+  "generated_at": "2026-12-06T08:40:15.111Z",
   "items": [
+    {
+      "fingerprint": "27cf988e476d29fd1b5f292d3ed9a81e3c42b706",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Namibia puts FMD sub-zoning plan on hold",
+      "url": "https://www.namibian.com.na/namibia-puts-fmd-sub-zoning-plan-on-hold/",
+      "published_at": "2026-12-05T16:01:00.000Z",
+      "created_at": "2026-12-06 08:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "a99f2b81b697ff5b48e99da45c41831a90bd6ca9",
       "disease": null,
@@ -1473,22 +1489,6 @@
       "url": "https://cyprus-mail.com/2026/11/27/e3-5m-in-compensation-approved-for-livestock-workers",
       "published_at": "2026-11-27T08:32:00.000Z",
       "created_at": "2026-11-27 22:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "5630a5d9fdf676d3688baffb4e2b5755b1295cc4",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Oregon’s first human bird flu case of 2026 is a dairy worker tied to Washington’s outbreak",
-      "url": "https://www.msn.com/en-us/news/other/oregon-s-first-human-bird-flu-case-of-2026-is-a-dairy-worker-tied-to-washington-s-outbreak/ar-AA2ind06",
-      "published_at": "2026-11-27T06:30:00.000Z",
-      "created_at": "2026-11-27 16:40:14",
       "ai_at": null,
       "dup_count": 1
     }
