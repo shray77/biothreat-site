@@ -1,7 +1,39 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-07T08:40:14.628Z",
+  "generated_at": "2026-12-07T16:40:15.508Z",
   "items": [
+    {
+      "fingerprint": "5e3f889e56860be14e06e3ed2b278e71669923ea",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Alberta poultry farmers on edge after avian flu outbreak linked to national poultry show",
+      "url": "https://www.cbc.ca/news/canada/edmonton/avian-influenza-alberta-9.7449269",
+      "published_at": "2026-12-07T05:00:00.000Z",
+      "created_at": "2026-12-07 16:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "e6787eb16ad1de9cf3101836bc00b6b378ca8227",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Hong Kong Suspends Poultry Imports Amid H5N1 Avian Influenza Outbreaks in Multiple Countries",
+      "url": "https://www.bastillepost.com/global/article/6431700-hong-kong-suspends-poultry-imports-amid-h5n1-avian-influenza-outbreaks-in-multiple-countries-3",
+      "published_at": "2026-12-06T19:50:00.000Z",
+      "created_at": "2026-12-07 16:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "2c2efe6236b67df7b0349323c58564067be9f63f",
       "disease": null,
@@ -1468,37 +1500,15 @@
       "published_at": "2026-11-28T10:00:00.000Z",
       "created_at": "2026-11-29 10:40:13",
       "ai_at": null,
-      "dup_count": 3,
+      "dup_count": 2,
       "dups": [
         {
           "title": "Celebrity eagle Jackie’s death from bird flu offers window into pandemic",
           "url": "https://seahawkswire.usatoday.com/story/news/nation/2026/11/28/celebrity-bald-eagles-death-from-bird-flu-sheds-light-on-epidemic/92994214007/",
           "source_id": "bing-world-ai",
           "published_at": "2026-11-28T10:00:00.000Z"
-        },
-        {
-          "title": "Celebrity eagle Jackie’s death from bird flu offers window into pandemic",
-          "url": "https://cardswire.usatoday.com/story/news/nation/2026/11/28/celebrity-bald-eagles-death-from-bird-flu-sheds-light-on-epidemic/92994214007/",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-11-28T03:00:00.000Z"
         }
       ]
-    },
-    {
-      "fingerprint": "327c522d6bd4e264f8b9abd2eb34abd2db54fb04",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Avian Flu Diary: Microorganisms: Avian Influenza A(H5) in Cats and Exposed Humans in Poland, 2023–2025: Findings from One Health Surveillance Investigations",
-      "url": "https://www.europesays.com/3407056/",
-      "published_at": "2026-11-28T06:45:00.000Z",
-      "created_at": "2026-11-28 22:40:13",
-      "ai_at": null,
-      "dup_count": 1
     }
   ]
 }
