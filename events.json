@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-07T02:40:14.415Z",
+  "generated_at": "2026-12-07T08:40:14.628Z",
   "items": [
+    {
+      "fingerprint": "2c2efe6236b67df7b0349323c58564067be9f63f",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Researchers examine how animal diseases can reshape global trade",
+      "url": "https://www.nationalhogfarmer.com/livestock-management/researchers-examine-how-animal-diseases-can-reshape-global-trade",
+      "published_at": "2026-12-06T16:00:00.000Z",
+      "created_at": "2026-12-07 08:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "c560d0471a81dce41aa21f4301793167d2710bec",
       "disease": null,
@@ -1481,22 +1497,6 @@
       "url": "https://www.europesays.com/3407056/",
       "published_at": "2026-11-28T06:45:00.000Z",
       "created_at": "2026-11-28 22:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "bc315d781aa10a23ecb842d26a089f860dd48e26",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "€3.5m scheme to protect jobs at Cyprus farms hit by foot-and-mouth disease",
-      "url": "https://knews.kathimerini.com.cy/en/news/€3-5m-scheme-to-protect-jobs-at-cyprus-farms-hit-by-foot-and-mouth-disease",
-      "published_at": "2026-11-28T01:33:00.000Z",
-      "created_at": "2026-11-28 16:40:13",
       "ai_at": null,
       "dup_count": 1
     }
