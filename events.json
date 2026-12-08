@@ -1,7 +1,39 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-08T16:40:15.541Z",
+  "generated_at": "2026-12-08T18:40:14.358Z",
   "items": [
+    {
+      "fingerprint": "9bb5258894703884ed90e2d5d15a9b25a9e00b6e",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Three swine fever outbreaks in Chișinău; ANSA is monitoring school and hospital canteens",
+      "url": "https://moldova1.md/p/92183",
+      "published_at": "2026-12-08T07:29:00.000Z",
+      "created_at": "2026-12-08 18:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "5c27ed80ca09d8701eaec32e20a4228f2f890438",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Government spends R888.8m on foot-and-mouth disease vaccines",
+      "url": "https://www.businessday.co.za/news/2026-12-08-government-spends-r8888m-on-foot-and-mouth-disease-vaccines/",
+      "published_at": "2026-12-08T05:17:00.000Z",
+      "created_at": "2026-12-08 18:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "45a0dd2e895528e58ec9a382f4edfe571ce8650f",
       "disease": null,
@@ -1470,21 +1502,7 @@
       "published_at": "2026-11-29T16:00:00.000Z",
       "created_at": "2026-11-30 16:40:13",
       "ai_at": null,
-      "dup_count": 3,
-      "dups": [
-        {
-          "title": "P336M swine fever aid falls short, groups say",
-          "url": "https://www.msn.com/en-ph/news/other/p336m-swine-fever-aid-falls-short-groups-say/ar-AA2iuOE6",
-          "source_id": "bing-world-asf",
-          "published_at": "2026-11-29T13:42:18.000Z"
-        },
-        {
-          "title": "P336M swine fever aid falls short, groups say",
-          "url": "https://www.msn.com/en-ph/news/money/p336m-swine-fever-aid-falls-short-groups-say/ar-AA2iuOE6",
-          "source_id": "bing-world-asf",
-          "published_at": "2026-11-29T13:42:18.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "262e30ef35c6aab9fb171fb33beb10e0ecad57ed",
