@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-08T02:40:14.215Z",
+  "generated_at": "2026-12-08T04:40:14.482Z",
   "items": [
+    {
+      "fingerprint": "eacfed3a6f07e69bf8cc31ee89c77baa236e3e23",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Telangana faces heightened bird flu outbreak risk as climate shifts: ICAR study",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-faces-heightened-bird-flu-outbreak-risk-as-climate-shifts-icar-study/articleshow/136540038.cms",
+      "published_at": "2026-12-07T17:10:00.000Z",
+      "created_at": "2026-12-08 04:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "b00c83cc5d790ff9944663676591a6d13fdf7423",
       "disease": null,
@@ -15,6 +31,38 @@
       "url": "https://www.namibiansun.com/mw-main/livestock-sector-faces-185-decline-NMH023097-3015-28468",
       "published_at": "2026-12-07T16:05:00.000Z",
       "created_at": "2026-12-08 02:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "c1521a707b7d3fd013fb993ff245b25da9dc5eba",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "One Otago outbreak cost 18 times this entire bird flu grant",
+      "url": "https://b2bnews.co.nz/news/bird-flu-grant-1-point-4m-for-79-poultry-farms-vs-25m-outbreak/",
+      "published_at": "2026-12-07T16:00:00.000Z",
+      "created_at": "2026-12-08 04:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "11096dafb828d15e4c8ef8ac5e8dbff54c124a64",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Climate change may raise bird flu outbreak risk in Telangana: ICAR study",
+      "url": "https://hyderabadmail.com/climate-change-bird-flu-risk-telangana-icar-study/",
+      "published_at": "2026-12-07T09:12:00.000Z",
+      "created_at": "2026-12-08 04:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1477,46 +1525,6 @@
       "created_at": "2026-11-29 16:40:14",
       "ai_at": null,
       "dup_count": 1
-    },
-    {
-      "fingerprint": "45b4c645d0233327d4b0aa7bfbac94a44c6674c2",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-lsd",
-      "title": "Winter Is the Real Season for Fly Control: Lumpy Skin Disease and \"Pre-Outbreak\" Preparedness",
-      "url": "https://note.com/limber_duck9213/n/n3b36f52bf06f?hl=en",
-      "published_at": "2026-11-29T02:24:00.000Z",
-      "created_at": "2026-11-30 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "badb932024007f6d76aca715fe58e02a53803127",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Namakkal seeks disease-free zone to shield egg exports from bird flu outbreaks in other regions",
-      "url": "https://www.msn.com/en-in/money/general/namakkal-seeks-disease-free-zone-to-shield-egg-exports-from-bird-flu-outbreaks-in-other-regions/ar-AA2irvvh",
-      "published_at": "2026-11-28T17:23:44.000Z",
-      "created_at": "2026-11-30 04:40:13",
-      "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Namakkal seeks disease-free zone to shield egg exports from bird flu outbreaks in other regions",
-          "url": "https://www.msn.com/en-in/news/other/namakkal-seeks-disease-free-zone-to-shield-egg-exports-from-bird-flu-outbreaks-in-other-regions/ar-AA2irvvh",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-11-28T17:23:44.000Z"
-        }
-      ]
     }
   ]
 }
