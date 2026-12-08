@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-08T10:40:15.213Z",
+  "generated_at": "2026-12-08T12:40:14.565Z",
   "items": [
+    {
+      "fingerprint": "123d1e47f71310b215d421e5e662cc5363d0bed9",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Foot-and-Mouth Disease: Finding Sentinel Animals Remains a Challenge",
+      "url": "https://en.politis.com.cy/news/cy-news/1080439/foot-and-mouth-disease-finding-sentinel-animals-remains-a-challenge",
+      "published_at": "2026-12-08T00:41:00.000Z",
+      "created_at": "2026-12-08 12:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "eacfed3a6f07e69bf8cc31ee89c77baa236e3e23",
       "disease": null,
@@ -1499,22 +1515,6 @@
       "url": "https://www.khaosodenglish.com/news/2026/11/29/songkhla-farmers-report-100-cattle-deaths-amid-foot-and-mouth-disease-concerns/",
       "published_at": "2026-11-29T06:43:00.000Z",
       "created_at": "2026-11-29 22:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "e03d2d7dad54867906898874eb0e14fe63fe7a6b",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Thailand's Songkhla farmers report about 100 cattle deaths amid foot-and-mouth disease concerns",
-      "url": "https://www.efeedlink.com/articles/thailand-s-songkhla-farmers-report-about-100-cattle-deaths-amid-foot-and-mouth-disease-concerns",
-      "published_at": "2026-11-29T04:36:00.000Z",
-      "created_at": "2026-11-30 12:40:13",
       "ai_at": null,
       "dup_count": 1
     }
