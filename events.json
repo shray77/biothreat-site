@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-08T04:40:14.482Z",
+  "generated_at": "2026-12-08T10:40:15.213Z",
   "items": [
     {
       "fingerprint": "eacfed3a6f07e69bf8cc31ee89c77baa236e3e23",
@@ -99,7 +99,7 @@
       "dup_count": 1
     },
     {
-      "fingerprint": "5e3f889e56860be14e06e3ed2b278e71669923ea",
+      "fingerprint": "7c2f6b6c8f5604581382151cc50e44d0c08a1e88",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -108,11 +108,19 @@
       "ai_summary": null,
       "source_id": "bing-world-ai",
       "title": "Alberta poultry farmers on edge after avian flu outbreak linked to national poultry show",
-      "url": "https://www.cbc.ca/news/canada/edmonton/avian-influenza-alberta-9.7449269",
+      "url": "https://www.msn.com/en-ca/money/general/alberta-poultry-farmers-on-edge-after-avian-flu-outbreak-linked-to-national-poultry-show/ar-AA2j1wmI",
       "published_at": "2026-12-07T05:00:00.000Z",
-      "created_at": "2026-12-07 16:40:14",
+      "created_at": "2026-12-08 10:40:13",
       "ai_at": null,
-      "dup_count": 1
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Alberta poultry farmers on edge after avian flu outbreak linked to national poultry show",
+          "url": "https://www.cbc.ca/news/canada/edmonton/avian-influenza-alberta-9.7449269",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-07T05:00:00.000Z"
+        }
+      ]
     },
     {
       "fingerprint": "e6787eb16ad1de9cf3101836bc00b6b378ca8227",
@@ -1507,22 +1515,6 @@
       "url": "https://www.efeedlink.com/articles/thailand-s-songkhla-farmers-report-about-100-cattle-deaths-amid-foot-and-mouth-disease-concerns",
       "published_at": "2026-11-29T04:36:00.000Z",
       "created_at": "2026-11-30 12:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "252265345d99e730e3e2d6b0fa76c3b1802ff9f2",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Additional Foot-and-Mouth Disease Case Confirmed at Cattle Farm in Ganghwa, Incheon... 20 Cases Reported This Year",
-      "url": "https://www.asiae.co.kr/en/article/2026112920503492702",
-      "published_at": "2026-11-29T03:50:00.000Z",
-      "created_at": "2026-11-29 16:40:14",
       "ai_at": null,
       "dup_count": 1
     }
