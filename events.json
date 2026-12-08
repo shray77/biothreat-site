@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-07T22:40:15.035Z",
+  "generated_at": "2026-12-08T02:40:14.215Z",
   "items": [
+    {
+      "fingerprint": "b00c83cc5d790ff9944663676591a6d13fdf7423",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Livestock sector faces 18.5% decline",
+      "url": "https://www.namibiansun.com/mw-main/livestock-sector-faces-185-decline-NMH023097-3015-28468",
+      "published_at": "2026-12-07T16:05:00.000Z",
+      "created_at": "2026-12-08 02:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "54af1a32c990b45cb5d4ca9a738382a1b46c0307",
       "disease": null,
@@ -1501,22 +1517,6 @@
           "published_at": "2026-11-28T17:23:44.000Z"
         }
       ]
-    },
-    {
-      "fingerprint": "6d2df18bae8ea6acd2bdea136009bdd9630fe027",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "\"avian-influenza\"",
-      "url": "https://telanganatoday.com/tag/avian-influenza",
-      "published_at": "2026-11-28T16:00:00.000Z",
-      "created_at": "2026-11-29 16:40:14",
-      "ai_at": null,
-      "dup_count": 1
     }
   ]
 }
