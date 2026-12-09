@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-09T06:40:15.481Z",
+  "generated_at": "2026-12-09T12:40:15.128Z",
   "items": [
     {
       "fingerprint": "c5cfdff9f8284449ce80ba0d785f18a9f5d911ef",
@@ -275,7 +275,7 @@
       "dup_count": 1
     },
     {
-      "fingerprint": "7c2f6b6c8f5604581382151cc50e44d0c08a1e88",
+      "fingerprint": "db83f23cfe97ec32c812c2e6d065158b86c7274e",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -284,12 +284,18 @@
       "ai_summary": null,
       "source_id": "bing-world-ai",
       "title": "Alberta poultry farmers on edge after avian flu outbreak linked to national poultry show",
-      "url": "https://www.msn.com/en-ca/money/general/alberta-poultry-farmers-on-edge-after-avian-flu-outbreak-linked-to-national-poultry-show/ar-AA2j1wmI",
+      "url": "https://www.msn.com/en-ca/news/other/alberta-poultry-farmers-on-edge-after-avian-flu-outbreak-linked-to-national-poultry-show/ar-AA2j1wmI",
       "published_at": "2026-12-07T05:00:00.000Z",
-      "created_at": "2026-12-08 10:40:13",
+      "created_at": "2026-12-09 12:40:13",
       "ai_at": null,
-      "dup_count": 2,
+      "dup_count": 3,
       "dups": [
+        {
+          "title": "Alberta poultry farmers on edge after avian flu outbreak linked to national poultry show",
+          "url": "https://www.msn.com/en-ca/money/general/alberta-poultry-farmers-on-edge-after-avian-flu-outbreak-linked-to-national-poultry-show/ar-AA2j1wmI",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-07T05:00:00.000Z"
+        },
         {
           "title": "Alberta poultry farmers on edge after avian flu outbreak linked to national poultry show",
           "url": "https://www.cbc.ca/news/canada/edmonton/avian-influenza-alberta-9.7449269",
@@ -1524,22 +1530,6 @@
       "title": "Defra announces third avian flu outbreak near Driffield",
       "url": "https://www.yorkpress.co.uk/news/26773658.defra-announces-third-avian-flu-outbreak-near-driffield/",
       "published_at": "2026-11-30T02:38:00.000Z",
-      "created_at": "2026-11-30 12:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "7a41dd73c302e22c66495344c9952b49c20b82f2",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Defra confirms bird flu outbreak at Yorkshire farm",
-      "url": "https://www.yorkpress.co.uk/news/26773541.defra-confirms-bird-flu-outbreak-yorkshire-farm/",
-      "published_at": "2026-11-30T02:18:00.000Z",
       "created_at": "2026-11-30 12:40:13",
       "ai_at": null,
       "dup_count": 1
