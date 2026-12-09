@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-08T18:40:14.358Z",
+  "generated_at": "2026-12-09T00:40:14.361Z",
   "items": [
     {
       "fingerprint": "9bb5258894703884ed90e2d5d15a9b25a9e00b6e",
@@ -655,6 +655,22 @@
       "url": "https://www.poultrymed.com/ID-Eng-RusH041226",
       "published_at": "2026-12-03T18:05:00.000Z",
       "created_at": "2026-12-04 20:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "140af762543015e04f7d73ac05e4f8207fe86bd9",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Foot-and-Mouth Disease Hits Pig Farm in Anseong",
+      "url": "https://en.sedaily.com/society/2026/12/03/foot-and-mouth-disease-hits-pig-farm-in-anseong",
+      "published_at": "2026-12-03T06:42:00.000Z",
+      "created_at": "2026-12-09 00:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1517,22 +1533,6 @@
       "url": "https://dairynews.today/news/kenyan_farmers_seek_cheaper_livestock_vaccines_as_doses_cost_about_ksh_1_000_5270279.html",
       "published_at": "2026-11-29T16:00:00.000Z",
       "created_at": "2026-11-30 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "3354d8de85a614cf5c0f25faa18132aa5b114c70",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Kenyan farmers seek cheaper livestock vaccines as doses cost about KSh 1,000",
-      "url": "https://dairynews.today/news/kenyan_farmers_seek_cheaper_livestock_vaccines_as_doses_cost_about_ksh_1_000_5270279.html",
-      "published_at": "2026-11-29T16:00:00.000Z",
-      "created_at": "2026-11-30 12:40:13",
       "ai_at": null,
       "dup_count": 1
     }
