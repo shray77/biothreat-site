@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-09T20:40:14.766Z",
+  "generated_at": "2026-12-09T22:40:15.384Z",
   "items": [
     {
       "fingerprint": "2e7270186ec0480b3d3aba9006e6fd4d8598c247",
@@ -593,6 +593,30 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "4f65849f73267ca1f89298c6003d4cf0d330fc1f",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Farmers want to expedite ASF payouts",
+      "url": "https://www.msn.com/en-ph/news/other/farmers-want-to-expedite-asf-payouts/ar-AA2iVNb2",
+      "published_at": "2026-12-05T08:00:00.000Z",
+      "created_at": "2026-12-09 22:40:13",
+      "ai_at": null,
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Farmers want to expedite ASF payouts",
+          "url": "https://www.philstar.com/business/2026/12/06/2574828/farmers-want-expedite-asf-payouts",
+          "source_id": "bing-world-asf",
+          "published_at": "2026-12-05T01:59:00.000Z"
+        }
+      ]
+    },
+    {
       "fingerprint": "342e890d3e375f50322a00d354a98a02d38e1441",
       "disease": null,
       "country": null,
@@ -605,22 +629,6 @@
       "url": "https://egyptian-gazette.com/world/japan-confirms-1st-bird-flu-outbreak-in-kyushu/",
       "published_at": "2026-12-05T03:25:00.000Z",
       "created_at": "2026-12-05 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "1b48a3f49994dd23193a51b1724303335d2c4e89",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Farmers want to expedite ASF payouts",
-      "url": "https://www.philstar.com/business/2026/12/06/2574828/farmers-want-expedite-asf-payouts",
-      "published_at": "2026-12-05T01:59:00.000Z",
-      "created_at": "2026-12-05 18:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1533,22 +1541,6 @@
       "url": "https://www.bastillepost.com/global/article/6412586-hong-kong-suspends-poultry-imports-from-japan-due-to-avian-influenza-outbreaks",
       "published_at": "2026-11-30T21:05:00.000Z",
       "created_at": "2026-12-01 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "c2389b4cdf2828a5e1c55f0dab2ca9ec4c682967",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Companies and Brands",
-      "url": "https://247wallst.com/companies-and-brands/page/79/",
-      "published_at": "2026-11-30T16:00:00.000Z",
-      "created_at": "2026-12-02 06:40:13",
       "ai_at": null,
       "dup_count": 1
     }
