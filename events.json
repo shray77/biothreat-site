@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-10T10:40:16.079Z",
+  "generated_at": "2026-12-10T12:40:14.604Z",
   "items": [
     {
       "fingerprint": "7a29090833ef3f2a40a3dc61d632e904c534d84a",
@@ -15,6 +15,22 @@
       "url": "https://www.yorkpress.co.uk/news/26805207.second-bird-flu-outbreak-confirmed-near-northallerton/",
       "published_at": "2026-12-10T01:21:00.000Z",
       "created_at": "2026-12-10 10:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "224a1fc7bb1ced658c12d0e382227dc62658c854",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Uganda: Ibanda Steps Up Livestock Disease Control Ahead of Christmas",
+      "url": "https://allafrica.com/stories/202612100243.html",
+      "published_at": "2026-12-10T00:37:00.000Z",
+      "created_at": "2026-12-10 12:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -211,6 +227,22 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "d6200da5d1f560bfc1e1ae6266ca3bcf0e974cd6",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "The critical role of biosecurity",
+      "url": "https://www.farmersweekly.co.za/farming-tips/how-to-livestock/the-critical-role-of-biosecurity/",
+      "published_at": "2026-12-09T07:00:00.000Z",
+      "created_at": "2026-12-10 12:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "a8d66d161a2e0e27b2a72438b7f461a7d82fd98f",
       "disease": null,
       "country": null,
@@ -223,6 +255,22 @@
       "url": "https://www.farminguk.com/news/government-launches-illegal-meat-crackdown-as-disease-fears-mount_69618.html",
       "published_at": "2026-12-09T05:09:00.000Z",
       "created_at": "2026-12-09 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "cbfc4cc7215167c8e06a2db3e97cdd765a1ad1bb",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "BREAKING NEWS: FMD outbreak confirmed in Namibia’s FMD-free zone",
+      "url": "https://observer24.com.na/breaking-news-fmd-outbreak-confirmed-in-namibias-fmd-free-zone/",
+      "published_at": "2026-12-09T00:10:00.000Z",
+      "created_at": "2026-12-10 12:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1493,54 +1541,6 @@
       "url": "https://dailydispatch.co.za/news/2026-12-02-eastern-cape-receives-500-000-foot-and-mouth-vaccine-doses/",
       "published_at": "2026-12-01T07:00:00.000Z",
       "created_at": "2026-12-02 06:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "81ea177d5b7529c10285dc0f13915ff41e866760",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Foot-and-mouth disease confirmed at pig farm in Anseong, Gyeonggi Province; 24-hour movement ban covers 7 cities and counties",
-      "url": "https://biz.heraldcorp.com/article/10955341",
-      "published_at": "2026-12-01T06:10:00.000Z",
-      "created_at": "2026-12-01 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "bbd8d652f5db2c755b9c9baad3aaeb4a74066057",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Samboan ASF outbreak contained",
-      "url": "https://www.sunstar.com.ph/cebu/samboan-asf-outbreak-contained",
-      "published_at": "2026-12-01T05:45:00.000Z",
-      "created_at": "2026-12-01 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "9c0b218ec049b6dadd2dfa2d28d6dc49bd015c17",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Wildlife rescue centres close due to avian flu outbreak in Lincolnshire",
-      "url": "https://www.msn.com/en-gb/money/general/wildlife-rescue-centres-close-due-to-avian-flu-outbreak-in-lincolnshire/ar-AA2iCC7Y",
-      "published_at": "2026-12-01T04:01:54.000Z",
-      "created_at": "2026-12-03 16:40:13",
       "ai_at": null,
       "dup_count": 1
     }
