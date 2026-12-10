@@ -1,9 +1,57 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-10T02:40:14.668Z",
+  "generated_at": "2026-12-10T10:40:16.079Z",
   "items": [
     {
-      "fingerprint": "a21b20660f4e021832e6a387efc8a70c3565f1e9",
+      "fingerprint": "7a29090833ef3f2a40a3dc61d632e904c534d84a",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Second bird flu outbreak confirmed near Northallerton",
+      "url": "https://www.yorkpress.co.uk/news/26805207.second-bird-flu-outbreak-confirmed-near-northallerton/",
+      "published_at": "2026-12-10T01:21:00.000Z",
+      "created_at": "2026-12-10 10:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "cd438f59a97d92ca267116cd3c8b0a3bd8d7854c",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird Flu Outbreak Confirmed At Commercial Poultry Farm In Cavan",
+      "url": "https://www.midlands103.com/news/midlands-news/bird-flu-outbreak-confirmed-at-commercial-poultry-farm-in-cavan/",
+      "published_at": "2026-12-09T22:55:00.000Z",
+      "created_at": "2026-12-10 10:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "c733ce21d0a63bfba194e83b7428848125eba700",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird flu outbreak confirmed at farm in Co. Cavan",
+      "url": "https://www.irishpost.com/news/bird-flu-outbreak-confirmed-at-farm-in-co-cavan-317080",
+      "published_at": "2026-12-09T16:00:00.000Z",
+      "created_at": "2026-12-10 10:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "d515e099c406eef9f934c8693defde9fcc1ebb8e",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -12,11 +60,19 @@
       "ai_summary": null,
       "source_id": "bing-world-ai",
       "title": "Major protection zone established after highly pathogenic bird flu outbreak in UK",
-      "url": "https://www.msn.com/en-gb/money/general/major-protection-zone-established-after-highly-pathogenic-bird-flu-outbreak-in-uk/ar-AA2jekz7",
+      "url": "https://www.msn.com/en-gb/news/other/major-protection-zone-established-after-highly-pathogenic-bird-flu-outbreak-in-uk/ar-AA2jekz7",
       "published_at": "2026-12-09T14:08:39.000Z",
-      "created_at": "2026-12-10 02:40:13",
+      "created_at": "2026-12-10 10:40:14",
       "ai_at": null,
-      "dup_count": 1
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Major protection zone established after highly pathogenic bird flu outbreak in UK",
+          "url": "https://www.msn.com/en-gb/money/general/major-protection-zone-established-after-highly-pathogenic-bird-flu-outbreak-in-uk/ar-AA2jekz7",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-09T14:08:39.000Z"
+        }
+      ]
     },
     {
       "fingerprint": "d619fc404847646b2fc965bfadf65d03ebf967b0",
@@ -1406,15 +1462,7 @@
       "published_at": "2026-12-01T11:52:06.000Z",
       "created_at": "2026-12-02 06:40:13",
       "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "DA to disburse P336.9M as aid to livestock raisers this month",
-          "url": "https://www.manilatimes.net/2026/12/02/business/top-business/da-to-disburse-p3369m-as-aid-to-livestock-raisers-this-month/2481555",
-          "source_id": "bing-world-asf",
-          "published_at": "2026-12-01T02:00:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "b30ae12c44fff047e447573a13c1578acfe82405",
@@ -1493,46 +1541,6 @@
       "url": "https://www.msn.com/en-gb/money/general/wildlife-rescue-centres-close-due-to-avian-flu-outbreak-in-lincolnshire/ar-AA2iCC7Y",
       "published_at": "2026-12-01T04:01:54.000Z",
       "created_at": "2026-12-03 16:40:13",
-      "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Wildlife rescue centres close due to avian flu outbreak in Lincolnshire",
-          "url": "https://www.lincolnshirelive.co.uk/news/local-news/wildlife-rescue-centres-close-due-11262009",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-01T04:01:00.000Z"
-        }
-      ]
-    },
-    {
-      "fingerprint": "dc9522f613f8e1a0fd06c334ed68ee5a481868f5",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "No Fresh Outbreaks of African Swine Fever Reported in A&N Islands, AH&VS Urges Farmers and Public to Remain Vigilant",
-      "url": "https://nicobartimes.com/local-news/no-fresh-outbreaks-of-african-swine-fever-reported-in-an-islands-ahvs-urges-farmers-and-public-to-remain-vigilant/",
-      "published_at": "2026-12-01T02:29:00.000Z",
-      "created_at": "2026-12-01 22:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "4ede3f82ddb30526985220ce315604d3559d7756",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "ASF-hit hog raisers to receive overdue compensation",
-      "url": "https://tribune.net.ph/2026/12/01/asf-hit-hog-raisers-to-receive-overdue-compensation",
-      "published_at": "2026-12-01T02:09:00.000Z",
-      "created_at": "2026-12-01 22:40:13",
       "ai_at": null,
       "dup_count": 1
     }
