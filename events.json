@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-10T12:40:14.604Z",
+  "generated_at": "2026-12-10T16:40:14.342Z",
   "items": [
+    {
+      "fingerprint": "8e1339edcedb199b611191eff6fc5f916c4b7fc5",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "No shortage of turkeys expected following Cavan bird flu outbreak",
+      "url": "https://www.northernsound.ie/news/no-shortage-of-turkeys-expected-following-cavan-bird-flu-outbreak-296169",
+      "published_at": "2026-12-10T06:28:00.000Z",
+      "created_at": "2026-12-10 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "7a29090833ef3f2a40a3dc61d632e904c534d84a",
       "disease": null,
@@ -19,6 +35,30 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "0079d459bceab1b2586c617e8427e81cc94dc218",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Ibanda steps up livestock disease control ahead of Christmas",
+      "url": "https://www.msn.com/en-xl/africa/top-stories/ibanda-steps-up-livestock-disease-control-ahead-of-christmas/ar-AA2jfTGg",
+      "published_at": "2026-12-10T00:38:06.000Z",
+      "created_at": "2026-12-10 16:40:13",
+      "ai_at": null,
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Ibanda Steps Up Livestock Disease Control Ahead Of Christmas",
+          "url": "https://nilepost.co.ug/news/393738/ibanda-steps-up-livestock-disease-control-ahead-of-christmas",
+          "source_id": "bing-world-fmd",
+          "published_at": "2026-12-08T16:01:00.000Z"
+        }
+      ]
+    },
+    {
       "fingerprint": "224a1fc7bb1ced658c12d0e382227dc62658c854",
       "disease": null,
       "country": null,
@@ -31,6 +71,22 @@
       "url": "https://allafrica.com/stories/202612100243.html",
       "published_at": "2026-12-10T00:37:00.000Z",
       "created_at": "2026-12-10 12:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "d6fa0c507c407f5ca2c0d7bd074a0869c6b791b6",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird flu detected at Chattogram government farm, over 1,000 chickens culled",
+      "url": "https://www.tbsnews.net/bangladesh/health/bird-flu-detected-chattogram-government-farm-over-1000-chickens-culled-1629526",
+      "published_at": "2026-12-09T23:10:00.000Z",
+      "created_at": "2026-12-10 16:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -271,22 +327,6 @@
       "url": "https://observer24.com.na/breaking-news-fmd-outbreak-confirmed-in-namibias-fmd-free-zone/",
       "published_at": "2026-12-09T00:10:00.000Z",
       "created_at": "2026-12-10 12:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "c5cfdff9f8284449ce80ba0d785f18a9f5d911ef",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Ibanda Steps Up Livestock Disease Control Ahead Of Christmas",
-      "url": "https://nilepost.co.ug/news/393738/ibanda-steps-up-livestock-disease-control-ahead-of-christmas",
-      "published_at": "2026-12-08T16:01:00.000Z",
-      "created_at": "2026-12-09 06:40:14",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1493,54 +1533,6 @@
       "url": "https://manilastandard.net/business/314825441/govt-approves-p336-9m-for-hog-poultry-raisers.html",
       "published_at": "2026-12-01T12:44:00.000Z",
       "created_at": "2026-12-01 22:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "459e624214255df7875350257de39dbe6eef857d",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "DA to disburse P336.9M as aid to livestock raisers this month",
-      "url": "https://www.msn.com/en-ph/money/economy/da-to-disburse-p336-9m-as-aid-to-livestock-raisers-this-month/ar-AA2iEiuq",
-      "published_at": "2026-12-01T11:52:06.000Z",
-      "created_at": "2026-12-02 06:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "b30ae12c44fff047e447573a13c1578acfe82405",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Northern poultry farmers decry bird flu outbreaks, economic losses",
-      "url": "https://gazettengr.com/northern-poultry-farmers-decry-bird-flu-outbreaks-economic-losses/",
-      "published_at": "2026-12-01T07:55:00.000Z",
-      "created_at": "2026-12-01 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "8e0adf33da795dbb42554275aff655f2310b3491",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Eastern Cape receives 500,000 foot-and-mouth vaccine doses",
-      "url": "https://dailydispatch.co.za/news/2026-12-02-eastern-cape-receives-500-000-foot-and-mouth-vaccine-doses/",
-      "published_at": "2026-12-01T07:00:00.000Z",
-      "created_at": "2026-12-02 06:40:13",
       "ai_at": null,
       "dup_count": 1
     }
