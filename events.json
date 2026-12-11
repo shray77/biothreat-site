@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-11T10:40:14.572Z",
+  "generated_at": "2026-12-11T14:40:14.360Z",
   "items": [
+    {
+      "fingerprint": "a75c5bca6b0a9a5e3286da6c8fb4e5e04d63c76a",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "African swine fever confirmed in Hermanus",
+      "url": "https://novanews.co.za/hermanustimes/african-swine-fever-confirmed-in-hermanus/",
+      "published_at": "2026-12-11T00:46:00.000Z",
+      "created_at": "2026-12-11 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "ceaa0498029dab903a5126adf6af72a09159e02e",
       "disease": null,
@@ -15,6 +31,22 @@
       "url": "https://www.bastillepost.com/global/article/6447768-hong-kong-suspends-poultry-imports-from-ireland-amid-h5n1-avian-influenza-outbreak",
       "published_at": "2026-12-10T18:30:00.000Z",
       "created_at": "2026-12-11 10:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "018af385a47545131e75e96a9b94e313d16c7c3f",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Five more farms test positive for Foot-and-Mouth Disease in Karasburg",
+      "url": "https://economist.com.na/five-more-farms-test-positive-for-foot-and-mouth-disease-in-karasburg/",
+      "published_at": "2026-12-10T16:00:00.000Z",
+      "created_at": "2026-12-11 14:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1493,38 +1525,6 @@
       "url": "https://dairynews.today/news/fao_yashchur_sat1_mozhet_popast_v_novye_strany_azii_do_serediny_dekabrya_7265355.html",
       "published_at": "2026-12-02T15:24:00.000Z",
       "created_at": "2026-12-03 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "0457a2926decb6c3f7a574fd8e616c7352a52a1a",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Red Deer County breeder loses flock in bird flu outbreak linked to Sask. show",
-      "url": "https://www.townandcountrytoday.com/agriupdate/red-deer-county-breeder-loses-flock-in-bird-flu-outbreak-linked-to-sask-show-13086487",
-      "published_at": "2026-12-02T09:01:00.000Z",
-      "created_at": "2026-12-03 02:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "6489da040ef59aa9199cf4ccf71501aca22dc27b",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Second person tests positive for bird flu in Oregon as outbreak grows",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/bird-flu-h5n1-oregon-washington",
-      "published_at": "2026-12-02T06:45:00.000Z",
-      "created_at": "2026-12-02 20:40:13",
       "ai_at": null,
       "dup_count": 1
     }
