@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-11T02:40:15.050Z",
+  "generated_at": "2026-12-11T06:40:14.725Z",
   "items": [
+    {
+      "fingerprint": "a7e7c0ad85926d2ecca69d1a84d4e05020034153",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "HSE ‘closely monitoring’ bird flu outbreak in Cavan",
+      "url": "https://www.northernsound.ie/news/hse-closely-monitoring-bird-flu-outbreak-in-cavan-296192",
+      "published_at": "2026-12-10T09:13:00.000Z",
+      "created_at": "2026-12-11 06:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "8e1339edcedb199b611191eff6fc5f916c4b7fc5",
       "disease": null,
@@ -1516,22 +1532,6 @@
       "title": "African Swine Fever Outbreaks in Andaman Prompt Fresh Advisory on Pig Movement and Disease Control",
       "url": "https://thewaveandaman.com/african-swine-fever-andaman-pig-farmers-advisory/",
       "published_at": "2026-12-01T16:00:00.000Z",
-      "created_at": "2026-12-02 06:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "566e66edfab0a967ccd7003e13f1b1503ab6f298",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "FOR ASF AND BIRD FLU: Govt clears P336.9M to pay long-delayed claims",
-      "url": "https://malaya.com.ph/business/business-news/for-asf-and-bird-flu-govt-clears-p336-9m-to-pay-long-delayed-claims/",
-      "published_at": "2026-12-01T13:31:00.000Z",
       "created_at": "2026-12-02 06:40:13",
       "ai_at": null,
       "dup_count": 1
