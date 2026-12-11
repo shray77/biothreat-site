@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-11T16:40:15.220Z",
+  "generated_at": "2026-12-11T20:40:14.606Z",
   "items": [
     {
       "fingerprint": "209ba92ad8cda0360a2f1810865076b296f1c08d",
@@ -15,6 +15,22 @@
       "url": "https://uk.news.yahoo.com/bird-flu-outbreak-chelmsford-sparks-150000135.html",
       "published_at": "2026-12-11T07:00:00.000Z",
       "created_at": "2026-12-11 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "d26a8312439badba9d3b9f75c7e020b9a90c765d",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "DA bans pork, poultry imports from 6 countries",
+      "url": "https://www.philstar.com/headlines/2026/12/12/2576257/da-bans-pork-poultry-imports-6-countries",
+      "published_at": "2026-12-11T02:00:00.000Z",
+      "created_at": "2026-12-11 20:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1509,22 +1525,6 @@
       "url": "https://negrosnowdaily.com/hog-poultry-raisers-to-get-p336-9m-in-aid/",
       "published_at": "2026-12-02T16:00:00.000Z",
       "created_at": "2026-12-03 12:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "5d83e6d07ca177070182d0437084d91835b78d89",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Bird flu outbreak reported at govt poultry farm in Chhattisgarh",
-      "url": "https://nagalandpost.com/bird-flu-outbreak-reported-at-govt-poultry-farm-in-chhattisgarh/",
-      "published_at": "2026-12-02T16:00:00.000Z",
-      "created_at": "2026-12-03 10:40:13",
       "ai_at": null,
       "dup_count": 1
     }
