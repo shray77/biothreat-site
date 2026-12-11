@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-11T08:40:15.065Z",
+  "generated_at": "2026-12-11T10:40:14.572Z",
   "items": [
+    {
+      "fingerprint": "ceaa0498029dab903a5126adf6af72a09159e02e",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Hong Kong Suspends Poultry Imports from Ireland Amid H5N1 Avian Influenza Outbreak",
+      "url": "https://www.bastillepost.com/global/article/6447768-hong-kong-suspends-poultry-imports-from-ireland-amid-h5n1-avian-influenza-outbreak",
+      "published_at": "2026-12-10T18:30:00.000Z",
+      "created_at": "2026-12-11 10:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "502360cddbbfb89556517647a38373af9f5e6361",
       "disease": null,
@@ -67,7 +83,7 @@
       "dup_count": 1
     },
     {
-      "fingerprint": "7a29090833ef3f2a40a3dc61d632e904c534d84a",
+      "fingerprint": "3107726a39d9f68490032b982695b7746268824d",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -76,11 +92,19 @@
       "ai_summary": null,
       "source_id": "bing-world-ai",
       "title": "Second bird flu outbreak confirmed near Northallerton",
-      "url": "https://www.yorkpress.co.uk/news/26805207.second-bird-flu-outbreak-confirmed-near-northallerton/",
+      "url": "https://www.gazetteherald.co.uk/news/26805207.second-bird-flu-outbreak-confirmed-near-northallerton/",
       "published_at": "2026-12-10T01:21:00.000Z",
-      "created_at": "2026-12-10 10:40:14",
+      "created_at": "2026-12-11 10:40:13",
       "ai_at": null,
-      "dup_count": 1
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Second bird flu outbreak confirmed near Northallerton",
+          "url": "https://www.yorkpress.co.uk/news/26805207.second-bird-flu-outbreak-confirmed-near-northallerton/",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-10T01:21:00.000Z"
+        }
+      ]
     },
     {
       "fingerprint": "0079d459bceab1b2586c617e8427e81cc94dc218",
@@ -1501,38 +1525,6 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/02/bird-flu-h5n1-oregon-washington",
       "published_at": "2026-12-02T06:45:00.000Z",
       "created_at": "2026-12-02 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "a787b1f7a5adc4f1077202659f25da70a374c893",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Bird Flu Outbreak At Govt Poultry Farm In Chhattisgarh; Surveillance Intensified",
-      "url": "https://www.etvbharat.com/en/state/bird-flu-outbreak-at-govt-poultry-farm-in-chhattisgarh-enn26120205412",
-      "published_at": "2026-12-02T06:29:00.000Z",
-      "created_at": "2026-12-02 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "f31bd955e3c3b0c34e399f4d7e19202a70640d45",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "ANSA: new cases of African swine fever and rabies",
-      "url": "https://logos-pres.md/en/news/ansa-new-cases-of-african-swine-fever-and-rabies/",
-      "published_at": "2026-12-02T06:01:00.000Z",
-      "created_at": "2026-12-02 16:40:13",
       "ai_at": null,
       "dup_count": 1
     }
