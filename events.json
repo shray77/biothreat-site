@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-11T20:40:14.606Z",
+  "generated_at": "2026-12-12T06:40:15.084Z",
   "items": [
+    {
+      "fingerprint": "61f3f61b3c19fcebf21e69e5ec37255d8ebec6db",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Yakima County bird flu outbreak slows as most herds leave quarantine",
+      "url": "https://www.nbcrightnow.com/yakima/yakima-county-bird-flu-outbreak-slows-as-most-herds-leave-quarantine/article_cdda1c2c-ae40-4a5d-a5ac-540db3f4e279.html",
+      "published_at": "2026-12-11T19:42:00.000Z",
+      "created_at": "2026-12-12 06:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "209ba92ad8cda0360a2f1810865076b296f1c08d",
       "disease": null,
@@ -1509,22 +1525,6 @@
       "url": "https://businessmirror.com.ph/2025/12/03/spain-reports-new-swine-fever-cases-as-crisis-threatens-exports/",
       "published_at": "2026-12-02T16:00:00.000Z",
       "created_at": "2026-12-03 18:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "9178266cce522d8022ab313604bd7d15bdccfd19",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Hog, poultry raisers to get P336.9M in aid",
-      "url": "https://negrosnowdaily.com/hog-poultry-raisers-to-get-p336-9m-in-aid/",
-      "published_at": "2026-12-02T16:00:00.000Z",
-      "created_at": "2026-12-03 12:40:14",
       "ai_at": null,
       "dup_count": 1
     }
