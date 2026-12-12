@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-12T12:40:15.819Z",
+  "generated_at": "2026-12-12T20:40:14.041Z",
   "items": [
+    {
+      "fingerprint": "deedfb36cf2601b801e819d6920cde7dcd3b7bcf",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "New bird flu outbreak confirmed in Isle of Man as another flock faces cull",
+      "url": "https://www.iomtoday.co.im/news/new-bird-flu-outbreak-confirmed-in-isle-of-man-as-another-flock-faces-cull-980332",
+      "published_at": "2026-12-12T05:10:00.000Z",
+      "created_at": "2026-12-12 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "3c5ce0bbbb68692215b0ed24233ff059ad3df782",
       "disease": null,
@@ -1508,22 +1524,6 @@
       "title": "Foot-and-mouth outbreak puts livestock trade under quarantine",
       "url": "https://dailydispatch.co.za/news/2026-12-03-foot-and-mouth-outbreak-puts-livestock-trade-under-quarantine/",
       "published_at": "2026-12-02T21:00:00.000Z",
-      "created_at": "2026-12-03 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "6f7a7435ea8e3dbe4e93885d01f3c49502e91fd7",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Hong Kong Suspends Poultry Imports from Germany Due to H5N1 Avian Influenza Outbreaks",
-      "url": "https://www.bastillepost.com/global/article/6421217-hong-kong-suspends-poultry-imports-from-germany-due-to-h5n1-avian-influenza-outbreaks",
-      "published_at": "2026-12-02T20:27:00.000Z",
       "created_at": "2026-12-03 16:40:13",
       "ai_at": null,
       "dup_count": 1
