@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-12T10:40:14.151Z",
+  "generated_at": "2026-12-12T12:40:15.819Z",
   "items": [
+    {
+      "fingerprint": "3c5ce0bbbb68692215b0ed24233ff059ad3df782",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Fifth outbreak of bird flu in Driffield area",
+      "url": "https://www.msn.com/en-xl/news/other/fifth-outbreak-of-bird-flu-in-driffield-area/ar-AA2joOVn",
+      "published_at": "2026-12-11T23:08:04.000Z",
+      "created_at": "2026-12-12 12:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "61f3f61b3c19fcebf21e69e5ec37255d8ebec6db",
       "disease": null,
@@ -1509,22 +1525,6 @@
       "url": "https://www.bastillepost.com/global/article/6421217-hong-kong-suspends-poultry-imports-from-germany-due-to-h5n1-avian-influenza-outbreaks",
       "published_at": "2026-12-02T20:27:00.000Z",
       "created_at": "2026-12-03 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "ccb7435c4f141562a2fbb558e9577749eecbac9c",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Oregon Confirms Second Human H5N1 Avian Influenza Case Tied to Dairy Cattle Outbreak",
-      "url": "https://casrai.org/news/oregon-confirms-second-human-h5n1-bird-flu-case-2026",
-      "published_at": "2026-12-02T20:00:00.000Z",
-      "created_at": "2026-12-04 06:40:13",
       "ai_at": null,
       "dup_count": 1
     }
