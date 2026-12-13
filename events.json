@@ -1,9 +1,25 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-13T14:40:14.278Z",
+  "generated_at": "2026-12-13T20:40:14.286Z",
   "items": [
     {
-      "fingerprint": "b60780669a231040cbe2fbfe9eb99b609ff4a8e1",
+      "fingerprint": "ec8de5d3bf6cb330a77097876c02361e2312bdff",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Philippines lifts import ban on UK cattle and beef",
+      "url": "https://tradersunion.com/news/commodities/show/4685159-philippines-lifts-uk-cattle-beef-import-ban/",
+      "published_at": "2026-12-13T05:41:00.000Z",
+      "created_at": "2026-12-13 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "bf41a7d7528bd9f3f161885a326cd9dfcfba0aee",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -12,9 +28,49 @@
       "ai_summary": null,
       "source_id": "bing-world-ai",
       "title": "PHL lifts ban on UK beef after mad cow outbreak contained",
-      "url": "https://www.msn.com/en-ph/news/other/phl-lifts-ban-on-uk-beef-after-mad-cow-outbreak-contained/ar-AA2jrMKO",
+      "url": "https://www.msn.com/en-ph/money/general/phl-lifts-ban-on-uk-beef-after-mad-cow-outbreak-contained/ar-AA2jrMKO",
       "published_at": "2026-12-13T05:21:34.000Z",
-      "created_at": "2026-12-13 14:40:13",
+      "created_at": "2026-12-13 20:40:13",
+      "ai_at": null,
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "PHL lifts ban on UK beef after mad cow outbreak contained",
+          "url": "https://www.msn.com/en-ph/news/other/phl-lifts-ban-on-uk-beef-after-mad-cow-outbreak-contained/ar-AA2jrMKO",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-13T05:21:34.000Z"
+        }
+      ]
+    },
+    {
+      "fingerprint": "95802be3767b9567e5b5169224f127212ace40fe",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "PHL lifts ban on UK beef after mad cow outbreak contained",
+      "url": "https://www.msn.com/en-ph/money/general/phl-lifts-ban-on-uk-beef-after-mad-cow-outbreak-contained/ar-AA2jrMKO",
+      "published_at": "2026-12-13T05:21:34.000Z",
+      "created_at": "2026-12-13 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "983654c9ab818827e82a0f640cc749fee1e3552a",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "African swine fever confirmed in Hermanus as pig movement restrictions imposed",
+      "url": "https://capetimes.co.za/news/2026-12-13-african-swine-fever-confirmed-in-hermanus-as-pig-movement-restrictions-imposed/",
+      "published_at": "2026-12-13T05:00:00.000Z",
+      "created_at": "2026-12-13 20:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1469,62 +1525,6 @@
       "url": "https://www.pig-world.co.uk/news/france-on-high-alert-after-asf-found-close-to-border.html",
       "published_at": "2026-12-03T04:57:00.000Z",
       "created_at": "2026-12-03 18:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "ca37430549a41e260226d26b9ba63a3434d84a6a",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Multiple bird flu outbreaks detected in India: What people in Kerala, Tamil Nadu and Chhattisgarh need to know",
-      "url": "https://www.msn.com/en-in/health/general/multiple-bird-flu-outbreaks-detected-in-india-what-people-in-kerala-tamil-nadu-and-chhattisgarh-need-to-know/ar-AA2iMeMa",
-      "published_at": "2026-12-03T03:44:59.000Z",
-      "created_at": "2026-12-04 00:40:13",
-      "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Multiple Bird Flu Outbreaks Detected In India: What People In Kerala, Tamil Nadu And Chhattisgarh Need To Know",
-          "url": "https://www.ndtv.com/health/multiple-bird-flu-outbreaks-detected-in-india-what-people-in-kerala-tamil-nadu-and-chhattisgarh-need-to-know-12412478",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-03T03:44:00.000Z"
-        }
-      ]
-    },
-    {
-      "fingerprint": "ab736b1039b4c0d10da7bed52b7b341775677e69",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Bird Flu Outbreaks in Three States: Andaman and Nicobar Administration Advises Against Import of Live Poultry from Affected Areas",
-      "url": "https://nicobartimes.com/local-news/bird-flu-outbreaks-in-three-states-andaman-and-nicobar-administration-advises-against-poultry-imports-from-affected-areas/",
-      "published_at": "2026-12-03T02:25:00.000Z",
-      "created_at": "2026-12-04 00:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "902db69bca3f941c05f7b3b79678deb5c91b91c3",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Foot-and-mouth disease: six-monthly cattle vaccinations announced",
-      "url": "https://www.news24.com/business/economy/foot-and-mouth-disease-six-monthly-cattle-vaccinations-announced-20261203-0596",
-      "published_at": "2026-12-03T01:56:00.000Z",
-      "created_at": "2026-12-03 16:40:13",
       "ai_at": null,
       "dup_count": 1
     }
