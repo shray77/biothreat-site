@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-13T02:40:14.024Z",
+  "generated_at": "2026-12-13T06:40:14.524Z",
   "items": [
     {
       "fingerprint": "c68b3131d4685906a9023fbaa658d748bac737d7",
@@ -15,6 +15,22 @@
       "url": "https://www.newstalkflorida.com/featured/global-outbreak-of-influenza-is-threat-to-humans-and-animals/",
       "published_at": "2026-12-12T15:03:00.000Z",
       "created_at": "2026-12-13 02:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "867d0abea1d71e382ddd1fb620d4938ccda35f88",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Ministry ramps up disease surveillance amid year-end outbreak risks",
+      "url": "https://en.sggp.org.vn/ministry-ramps-up-disease-surveillance-amid-year-end-outbreak-risks-post131619.html",
+      "published_at": "2026-12-12T12:24:00.000Z",
+      "created_at": "2026-12-13 06:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1507,22 +1523,6 @@
       "source_id": "bing-world-asf",
       "title": "Seven rabies cases and three African swine fever outbreaks confirmed in Moldova",
       "url": "https://radiomoldova.md/p/91148",
-      "published_at": "2026-12-03T00:40:00.000Z",
-      "created_at": "2026-12-03 12:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "737960f2b5be28012b3a5a9bac6629142c93bcda",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "New animal disease outbreaks reported in Moldova. ANSA warns of public health risks",
-      "url": "https://moldova1.md/p/91771",
       "published_at": "2026-12-03T00:40:00.000Z",
       "created_at": "2026-12-03 12:40:14",
       "ai_at": null,
