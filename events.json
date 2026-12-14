@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-14T00:40:14.389Z",
+  "generated_at": "2026-12-14T06:40:14.223Z",
   "items": [
+    {
+      "fingerprint": "b2a5ffbd40ddc6c4c59a8cd2e6444de5e06ff894",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Vietnam's Thanh Hoa culls 604 pigs as ASF spreads to five villages in Tan Thanh commune",
+      "url": "https://www.efeedlink.com/articles/vietnams-thanh-hoa-culls-604-pigs-as-asf-spreads-to-five-villages-in-tan-thanh-commune",
+      "published_at": "2026-12-13T16:00:00.000Z",
+      "created_at": "2026-12-14 06:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "ec8de5d3bf6cb330a77097876c02361e2312bdff",
       "disease": null,
@@ -136,7 +152,15 @@
       "published_at": "2026-12-11T23:08:04.000Z",
       "created_at": "2026-12-12 12:40:14",
       "ai_at": null,
-      "dup_count": 1
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Fifth outbreak of bird flu in Driffield area",
+          "url": "https://www.bbc.com/news/articles/c60evjnpvn42o",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-11T15:59:00.000Z"
+        }
+      ]
     },
     {
       "fingerprint": "61f3f61b3c19fcebf21e69e5ec37255d8ebec6db",
@@ -1493,38 +1517,6 @@
       "url": "https://en.sedaily.com/society/2026/12/03/foot-and-mouth-disease-hits-pig-farm-in-anseong",
       "published_at": "2026-12-03T06:42:00.000Z",
       "created_at": "2026-12-09 00:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "143cc64ddb4866f0d2baf8342177343e0e381588",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "U.S. and Mexico forge long-term plan to beat New World screwworm",
-      "url": "https://www.nationalhogfarmer.com/livestock-management/u-s-and-mexico-forge-long-term-plan-to-beat-new-world-screwworm",
-      "published_at": "2026-12-03T05:19:00.000Z",
-      "created_at": "2026-12-03 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "ef0739e1636c99100ab05052c65683870666ea62",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Drought and avian influenza impacts push Canadian food prices higher for 2027",
-      "url": "https://pravdareport.com/news/world/175442-canada-grocery-prices-forecast/",
-      "published_at": "2026-12-03T04:58:00.000Z",
-      "created_at": "2026-12-03 16:40:13",
       "ai_at": null,
       "dup_count": 1
     }
