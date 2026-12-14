@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-13T20:40:14.286Z",
+  "generated_at": "2026-12-14T00:40:14.389Z",
   "items": [
     {
       "fingerprint": "ec8de5d3bf6cb330a77097876c02361e2312bdff",
@@ -327,6 +327,22 @@
       "url": "https://www.northernsound.ie/news/hse-closely-monitoring-bird-flu-outbreak-in-cavan-296192",
       "published_at": "2026-12-10T09:13:00.000Z",
       "created_at": "2026-12-11 06:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "64a2081b9277f20155abb8791aa820c2e2fbb371",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Portugal orders mandatory housing of poultry amid bird flu outbreak",
+      "url": "https://www.theportugalnews.com/news/2026-12-10/portugal-orders-mandatory-housing-of-poultry-amid-bird-flu-outbreak/1128942",
+      "published_at": "2026-12-10T06:33:00.000Z",
+      "created_at": "2026-12-14 00:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1509,22 +1525,6 @@
       "url": "https://pravdareport.com/news/world/175442-canada-grocery-prices-forecast/",
       "published_at": "2026-12-03T04:58:00.000Z",
       "created_at": "2026-12-03 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "db4e54055faca18ff0d601521e42152f670bd2f6",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "France on high alert, after ASF found close to border",
-      "url": "https://www.pig-world.co.uk/news/france-on-high-alert-after-asf-found-close-to-border.html",
-      "published_at": "2026-12-03T04:57:00.000Z",
-      "created_at": "2026-12-03 18:40:13",
       "ai_at": null,
       "dup_count": 1
     }
