@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-15T06:40:14.372Z",
+  "generated_at": "2026-12-15T14:40:15.117Z",
   "items": [
+    {
+      "fingerprint": "e438e05054d8c579210caae6e8b20a6ffcabcc98",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Japan reopens its borders to Italian-made hams and cured meats",
+      "url": "https://en.ilsole24ore.com/art/japan-reopens-its-borders-to-italian-hams-and-cured-meats-AJsx7nmC",
+      "published_at": "2026-12-15T04:50:00.000Z",
+      "created_at": "2026-12-15 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "bb81e25babf767ad4c5401ca8dca86570d181153",
       "disease": null,
@@ -15,6 +31,54 @@
       "url": "https://www.newsitem.com/news/state/lebanon-co-poultry-farm-quarantined-after-confirmed-bird-flu-outbreak/article_1f29affe-4865-48ba-bf56-cf171bf793ca.html",
       "published_at": "2026-12-14T20:45:00.000Z",
       "created_at": "2026-12-15 06:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "7d76a09bc084afaf6ee3cfce35745ebd21f42531",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Over 13,400 pigs infected with African swine fever in Ho Chi Minh City, up more than fivefold year on year",
+      "url": "https://news.tuoitre.vn/over-13400-pigs-infected-with-african-swine-fever-in-ho-chi-minh-city-up-more-than-fivefold-year-on-year-103261215172453613.htm",
+      "published_at": "2026-12-14T20:11:00.000Z",
+      "created_at": "2026-12-15 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "66cce44e5f5a0494b02dbfa181cd97c03b961da4",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Sabah’s bearded pig sightings plunge 97pc as African swine fever takes its toll, says WWF Malaysia",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/15/sabahs-bearded-pig-sightings-plunge-97pc-as-african-swine-fever-takes-its-toll-says-wwf-malaysia/247272",
+      "published_at": "2026-12-14T17:45:00.000Z",
+      "created_at": "2026-12-15 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "630152dd1fb419ed4c5f2594f1347ffec3940388",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "State makes swift response to Avian Influenza",
+      "url": "https://www.timesobserver.com/news/local-news/2026/12/state-makes-swift-response-to-avian-influenza/",
+      "published_at": "2026-12-14T16:00:00.000Z",
+      "created_at": "2026-12-15 14:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -403,6 +467,30 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "c6cc87fe3e63d864fc80a209e97cbe2f7ca9e8c5",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "DA bans pork, poultry imports from 6 countries",
+      "url": "https://www.msn.com/en-ph/food-and-drink/general/da-bans-pork-poultry-imports-from-6-countries/ar-AA2jmhBK",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "created_at": "2026-12-15 14:40:13",
+      "ai_at": null,
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "DA bans pork, poultry imports from 6 countries",
+          "url": "https://www.philstar.com/headlines/2026/12/12/2576257/da-bans-pork-poultry-imports-6-countries",
+          "source_id": "bing-world-asf",
+          "published_at": "2026-12-11T02:00:00.000Z"
+        }
+      ]
+    },
+    {
       "fingerprint": "209ba92ad8cda0360a2f1810865076b296f1c08d",
       "disease": null,
       "country": null,
@@ -415,22 +503,6 @@
       "url": "https://uk.news.yahoo.com/bird-flu-outbreak-chelmsford-sparks-150000135.html",
       "published_at": "2026-12-11T07:00:00.000Z",
       "created_at": "2026-12-11 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "d26a8312439badba9d3b9f75c7e020b9a90c765d",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "DA bans pork, poultry imports from 6 countries",
-      "url": "https://www.philstar.com/headlines/2026/12/12/2576257/da-bans-pork-poultry-imports-6-countries",
-      "published_at": "2026-12-11T02:00:00.000Z",
-      "created_at": "2026-12-11 20:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1445,78 +1517,6 @@
       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/japan039s-kyushu-region-confirms-first-bird-flu-outbreak",
       "published_at": "2026-12-04T20:30:00.000Z",
       "created_at": "2026-12-05 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "b1ab036fd85588a61913003dfda522e1be4e7092",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Japan confirms first bird flu outbreak in Kyushu this season, seventh nationwide",
-      "url": "https://www.malaymail.com/news/world/2026/12/05/japan-confirms-first-bird-flu-outbreak-in-kyushu-this-season-seventh-nationwide/246088",
-      "published_at": "2026-12-04T18:46:00.000Z",
-      "created_at": "2026-12-05 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "7bb509a2d9985ba7be57ab6ddae08779f8143890",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Lane County Bird Flu Outbreak Prompts Monitoring After Household Member Reports Symptoms",
-      "url": "https://hoodline.com/2026/12/lane-county-bird-flu-outbreak-prompts-monitoring-after-household-member-reports-symptoms/",
-      "published_at": "2026-12-04T15:22:00.000Z",
-      "created_at": "2026-12-05 04:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "a9e3de85141023623fcda0c5c613b1b012d971d0",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Oregon confirmed a human bird flu case tied to a Morrow County dairy outbreak",
-      "url": "https://www.msn.com/en-us/money/general/oregon-confirmed-a-human-bird-flu-case-tied-to-a-morrow-county-dairy-outbreak/ar-AA2iSxqU",
-      "published_at": "2026-12-04T13:25:00.000Z",
-      "created_at": "2026-12-05 08:40:13",
-      "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Oregon confirmed a human bird flu case tied to a Morrow County dairy outbreak",
-          "url": "https://www.msn.com/en-us/news/other/oregon-confirmed-a-human-bird-flu-case-tied-to-a-morrow-county-dairy-outbreak/ar-AA2iSxqU",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-04T13:25:00.000Z"
-        }
-      ]
-    },
-    {
-      "fingerprint": "0d6433b7645ea9d54ece248ddd4f90073a43d3fe",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Lane County household monitored after bird flu outbreak in flock",
-      "url": "https://www.kezi.com/news/local/lane-county-household-monitored-after-bird-flu-outbreak-in-flock/article_38410e4e-6f8a-4bbe-9864-a216f18d8461.html",
-      "published_at": "2026-12-04T12:18:00.000Z",
-      "created_at": "2026-12-05 04:40:13",
       "ai_at": null,
       "dup_count": 1
     }
