@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-15T20:40:14.352Z",
+  "generated_at": "2026-12-15T22:40:14.047Z",
   "items": [
     {
       "fingerprint": "354f4bad1479660cfd25c5e13af8aebdaecb8ae2",
@@ -31,6 +31,22 @@
       "url": "https://tpgonlinedaily.com/elephant-seal-tours-return-to-ano-nuevo-following-bird-flu-outbreak/",
       "published_at": "2026-12-15T10:14:00.000Z",
       "created_at": "2026-12-15 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "5406899450cd74fa491b7be1015b15b9e94abbe3",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "Bangladesh Survey Measures Cattle Farmers’ Losses During Lumpy Skin Disease Outbreaks",
+      "url": "https://bioengineer.org/bangladesh-survey-measures-cattle-farmers-losses-during-lumpy-skin-disease-outbreaks/",
+      "published_at": "2026-12-15T09:22:00.000Z",
+      "created_at": "2026-12-15 22:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1494,15 +1510,7 @@
       "published_at": "2026-12-05T08:00:00.000Z",
       "created_at": "2026-12-09 22:40:13",
       "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Farmers want to expedite ASF payouts",
-          "url": "https://www.philstar.com/business/2026/12/06/2574828/farmers-want-expedite-asf-payouts",
-          "source_id": "bing-world-asf",
-          "published_at": "2026-12-05T01:59:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "342e890d3e375f50322a00d354a98a02d38e1441",
