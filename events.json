@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-16T02:40:14.962Z",
+  "generated_at": "2026-12-16T08:40:14.498Z",
   "items": [
+    {
+      "fingerprint": "b71e6ecc9c4239a6607f0367d2f9525358e41f52",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Need for biosecurity stressed in wake of Avian flu outbreak - Kilkenny farming",
+      "url": "https://www.ireland-live.ie/south-east/kilkenny-live/need-for-biosecurity-stressed-in-wake-of-avian-flu-outbreak-kilkenny-farming-9501467",
+      "published_at": "2026-12-15T23:00:00.000Z",
+      "created_at": "2026-12-16 08:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "73274c3bc1dda88b6340cb1514118cb0daabf3d2",
       "disease": null,
@@ -63,6 +79,22 @@
       "url": "https://agrilifetoday.tamu.edu/2026/12/15/african-swine-fever-threatens-texas-pigs-from-farms-to-feral-hogs/",
       "published_at": "2026-12-15T14:17:00.000Z",
       "created_at": "2026-12-16 02:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "8b7b9257154743ba97dc2ce2dc1eeb788d9249ee",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Iranian scientists developed six-valent vaccine against foot-and-mouth disease",
+      "url": "https://en.abna24.com/news/1902301/Iranian-scientists-developed-six-valent-vaccine-against-foot-and-mouth",
+      "published_at": "2026-12-15T12:24:00.000Z",
+      "created_at": "2026-12-16 08:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1493,38 +1525,6 @@
       "url": "https://www.intellinews.com/namibias-savanna-beef-posts-4-6mn-interim-loss-as-disease-outbreak-threatens-export-recovery/",
       "published_at": "2026-12-06T08:26:00.000Z",
       "created_at": "2026-12-06 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "db3221b01772ac2696b8ea63d81975558f5821ed",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Administrator Declares Pig Farm at Lal Pahar, Chouldari, Epicentre of African Swine Fever Outbreak",
-      "url": "https://andamansheekha.com/167526/",
-      "published_at": "2026-12-05T16:01:00.000Z",
-      "created_at": "2026-12-06 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "27cf988e476d29fd1b5f292d3ed9a81e3c42b706",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Namibia puts FMD sub-zoning plan on hold",
-      "url": "https://www.namibian.com.na/namibia-puts-fmd-sub-zoning-plan-on-hold/",
-      "published_at": "2026-12-05T16:01:00.000Z",
-      "created_at": "2026-12-06 08:40:13",
       "ai_at": null,
       "dup_count": 1
     }
