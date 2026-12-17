@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-17T08:40:15.334Z",
+  "generated_at": "2026-12-17T14:40:14.409Z",
   "items": [
     {
       "fingerprint": "64d06c99aee87d86cceeedfdb570c2280addd0ed",
@@ -103,6 +103,22 @@
       "url": "https://www.namibiansun.com/mw-main/standard-bank-gives-n1m-to-fmd-fund-NMH023412-3015-28885",
       "published_at": "2026-12-15T16:05:00.000Z",
       "created_at": "2026-12-16 02:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "b5bf4ee392e1fb60849f27770bee8a41a773c09c",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Seasonal patterns of infectious diseases weaken, raising risk of localised overlapping outbreaks",
+      "url": "https://vietnamnews.vn/society/1806648/seasonal-patterns-of-infectious-diseases-weaken-raising-risk-of-localised-overlapping-outbreaks.html",
+      "published_at": "2026-12-15T16:00:00.000Z",
+      "created_at": "2026-12-17 14:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1504,17 +1520,11 @@
       "published_at": "2026-12-07T05:00:00.000Z",
       "created_at": "2026-12-09 12:40:13",
       "ai_at": null,
-      "dup_count": 3,
+      "dup_count": 2,
       "dups": [
         {
           "title": "Alberta poultry farmers on edge after avian flu outbreak linked to national poultry show",
           "url": "https://www.msn.com/en-ca/money/general/alberta-poultry-farmers-on-edge-after-avian-flu-outbreak-linked-to-national-poultry-show/ar-AA2j1wmI",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-07T05:00:00.000Z"
-        },
-        {
-          "title": "Alberta poultry farmers on edge after avian flu outbreak linked to national poultry show",
-          "url": "https://www.cbc.ca/news/canada/edmonton/avian-influenza-alberta-9.7449269",
           "source_id": "bing-world-ai",
           "published_at": "2026-12-07T05:00:00.000Z"
         }
