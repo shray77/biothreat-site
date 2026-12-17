@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-17T02:40:14.501Z",
+  "generated_at": "2026-12-17T08:40:15.334Z",
   "items": [
     {
       "fingerprint": "64d06c99aee87d86cceeedfdb570c2280addd0ed",
@@ -15,6 +15,22 @@
       "url": "https://www.northeastradiosd.com/post/south-dakota-department-of-health-issues-avian-influenza-alert-following-poultry-detections-in-clark",
       "published_at": "2026-12-16T17:15:00.000Z",
       "created_at": "2026-12-17 02:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "779f9df107bd356172c5d593094c5adb21b193f1",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "African swine fever outbreaks in southern Vietnam rise 37% in 2026 as pig losses reach 88,906",
+      "url": "https://www.efeedlink.com/articles/african-swine-fever-outbreaks-in-southern-vietnam-rise-37-in-2026-as-pig-losses-reach-88-906",
+      "published_at": "2026-12-16T16:00:00.000Z",
+      "created_at": "2026-12-17 08:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1503,22 +1519,6 @@
           "published_at": "2026-12-07T05:00:00.000Z"
         }
       ]
-    },
-    {
-      "fingerprint": "e6787eb16ad1de9cf3101836bc00b6b378ca8227",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Hong Kong Suspends Poultry Imports Amid H5N1 Avian Influenza Outbreaks in Multiple Countries",
-      "url": "https://www.bastillepost.com/global/article/6431700-hong-kong-suspends-poultry-imports-amid-h5n1-avian-influenza-outbreaks-in-multiple-countries-3",
-      "published_at": "2026-12-06T19:50:00.000Z",
-      "created_at": "2026-12-07 16:40:14",
-      "ai_at": null,
-      "dup_count": 1
     }
   ]
 }
