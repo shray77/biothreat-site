@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-16T20:40:14.639Z",
+  "generated_at": "2026-12-17T02:40:14.501Z",
   "items": [
+    {
+      "fingerprint": "64d06c99aee87d86cceeedfdb570c2280addd0ed",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "South Dakota Department of Health Issues Avian Influenza Alert Following Poultry Detections in Clark and Faulk Counties",
+      "url": "https://www.northeastradiosd.com/post/south-dakota-department-of-health-issues-avian-influenza-alert-following-poultry-detections-in-clark",
+      "published_at": "2026-12-16T17:15:00.000Z",
+      "created_at": "2026-12-17 02:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "aba304015350a14d779db2756bceffa02d0b0627",
       "disease": null,
@@ -1501,22 +1517,6 @@
       "url": "https://www.bastillepost.com/global/article/6431700-hong-kong-suspends-poultry-imports-amid-h5n1-avian-influenza-outbreaks-in-multiple-countries-3",
       "published_at": "2026-12-06T19:50:00.000Z",
       "created_at": "2026-12-07 16:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "1ea5bde2c17f5de45698051d081c0ccfe300e92f",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Researchers examine how animal diseases can reshape global trade",
-      "url": "https://www.nationalhogfarmer.com/livestock-management/researchers-examine-how-animal-diseases-can-reshape-global-trade",
-      "published_at": "2026-12-06T16:00:00.000Z",
-      "created_at": "2026-12-07 20:40:13",
       "ai_at": null,
       "dup_count": 1
     }
