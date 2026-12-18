@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-18T12:40:14.322Z",
+  "generated_at": "2026-12-18T18:40:15.265Z",
   "items": [
+    {
+      "fingerprint": "1f2696503a78e28293e7c3593376100c35285b55",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Philippines bans poultry from 5 countries",
+      "url": "https://www.philstar.com/business/2026/12/19/2577714/philippines-bans-poultry-5-countries",
+      "published_at": "2026-12-18T02:00:00.000Z",
+      "created_at": "2026-12-18 18:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "b84163a6dcb73f88baf5638a318aebae6418804c",
       "disease": null,
@@ -159,6 +175,22 @@
       "url": "https://www.ekathimerini.com/economy/1324600/disillusioned-lesvos-farmers-face-a-bleak-livestock-future/",
       "published_at": "2026-12-17T08:23:00.000Z",
       "created_at": "2026-12-17 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "c21b8e85e316f09888ac83d701c74b10ef1a5ba8",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Yakima County Bird Flu Outbreak Hits Nearly Every Dairy as ICE Arrests Keep Workers on Edge",
+      "url": "https://hoodline.com/2026/12/yakima-county-bird-flu-outbreak-hits-nearly-every-dairy-as-ice-arrests-keep-workers-on-edge/",
+      "published_at": "2026-12-17T06:32:00.000Z",
+      "created_at": "2026-12-18 18:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1503,38 +1535,6 @@
       "url": "https://www.citizen.co.za/news/south-africa/fmd-outbreak-under-control-as-15-million-cattle-vaccinated/",
       "published_at": "2026-12-08T08:40:00.000Z",
       "created_at": "2026-12-09 06:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "9bb5258894703884ed90e2d5d15a9b25a9e00b6e",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Three swine fever outbreaks in Chișinău; ANSA is monitoring school and hospital canteens",
-      "url": "https://moldova1.md/p/92183",
-      "published_at": "2026-12-08T07:29:00.000Z",
-      "created_at": "2026-12-08 18:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "5c27ed80ca09d8701eaec32e20a4228f2f890438",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Government spends R888.8m on foot-and-mouth disease vaccines",
-      "url": "https://www.businessday.co.za/news/2026-12-08-government-spends-r8888m-on-foot-and-mouth-disease-vaccines/",
-      "published_at": "2026-12-08T05:17:00.000Z",
-      "created_at": "2026-12-08 18:40:13",
       "ai_at": null,
       "dup_count": 1
     }
