@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-18T06:40:14.844Z",
+  "generated_at": "2026-12-18T12:40:14.322Z",
   "items": [
+    {
+      "fingerprint": "b84163a6dcb73f88baf5638a318aebae6418804c",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Authorities move to contain ASF outbreak in Sorsogon port town",
+      "url": "https://pia.gov.ph/news/authorities-move-to-contain-asf-outbreak-in-sorsogon-port-town/",
+      "published_at": "2026-12-18T01:35:00.000Z",
+      "created_at": "2026-12-18 12:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "760177aee8ddbfa989e8988fda4c95293ab7fbcb",
       "disease": null,
@@ -1519,22 +1535,6 @@
       "url": "https://www.businessday.co.za/news/2026-12-08-government-spends-r8888m-on-foot-and-mouth-disease-vaccines/",
       "published_at": "2026-12-08T05:17:00.000Z",
       "created_at": "2026-12-08 18:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "45a0dd2e895528e58ec9a382f4edfe571ce8650f",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "New Zealand allocates 1.4 million NZD to poultry farms for H5 avian influenza biosecurity upgrades",
-      "url": "https://pravdareport.com/news/world/176040-new-zealand-poultry-biosecurity-grant/",
-      "published_at": "2026-12-08T04:49:00.000Z",
-      "created_at": "2026-12-08 16:40:13",
       "ai_at": null,
       "dup_count": 1
     }
