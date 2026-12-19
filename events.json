@@ -1,9 +1,9 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-18T18:40:15.265Z",
+  "generated_at": "2026-12-19T02:40:14.004Z",
   "items": [
     {
-      "fingerprint": "1f2696503a78e28293e7c3593376100c35285b55",
+      "fingerprint": "4ae4fc31c18fc8d2cdd06921a7c594f279c5572d",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -12,11 +12,19 @@
       "ai_summary": null,
       "source_id": "bing-world-fmd",
       "title": "Philippines bans poultry from 5 countries",
-      "url": "https://www.philstar.com/business/2026/12/19/2577714/philippines-bans-poultry-5-countries",
-      "published_at": "2026-12-18T02:00:00.000Z",
-      "created_at": "2026-12-18 18:40:13",
+      "url": "https://www.philstar.com/business/2026/12/19/2577714/philippines-bans-poultry-5-countries?source=newscura",
+      "published_at": "2026-12-18T16:00:00.000Z",
+      "created_at": "2026-12-19 02:40:13",
       "ai_at": null,
-      "dup_count": 1
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Philippines bans poultry from 5 countries",
+          "url": "https://www.philstar.com/business/2026/12/19/2577714/philippines-bans-poultry-5-countries",
+          "source_id": "bing-world-fmd",
+          "published_at": "2026-12-18T02:00:00.000Z"
+        }
+      ]
     },
     {
       "fingerprint": "b84163a6dcb73f88baf5638a318aebae6418804c",
@@ -1518,22 +1526,6 @@
       "title": "Government’s Chief Vet explains why healthy birds can be destroyed during bird flu outbreak",
       "url": "https://www.iomtoday.co.im/news/governments-chief-vet-explains-why-healthy-birds-can-be-destroyed-during-bird-flu-outbreak-979254",
       "published_at": "2026-12-08T09:28:00.000Z",
-      "created_at": "2026-12-09 06:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "0e6bf26cb38b9e26d4ffe96a8f038382ca45e6a6",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "FMD outbreak ‘under control’ as 15 million cattle vaccinated",
-      "url": "https://www.citizen.co.za/news/south-africa/fmd-outbreak-under-control-as-15-million-cattle-vaccinated/",
-      "published_at": "2026-12-08T08:40:00.000Z",
       "created_at": "2026-12-09 06:40:14",
       "ai_at": null,
       "dup_count": 1
