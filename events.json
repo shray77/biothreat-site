@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-19T08:40:14.084Z",
+  "generated_at": "2026-12-19T14:40:14.641Z",
   "items": [
+    {
+      "fingerprint": "52d04074a46f4181e98c3b8f89eb78c33a5870bd",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Senekis announces support plan for employees affected by FMD outbreak",
+      "url": "https://cyprus-mail.com/2026/12/19/senekis-announces-support-plan-for-employees-affected-by-fmd-outbreak",
+      "published_at": "2026-12-19T04:23:00.000Z",
+      "created_at": "2026-12-19 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "5a2653ab9a6f0b127281dfeb8d304eb05742d7eb",
       "disease": null,
@@ -1200,15 +1216,7 @@
       "published_at": "2026-12-10T00:38:06.000Z",
       "created_at": "2026-12-10 16:40:13",
       "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Ibanda Steps Up Livestock Disease Control Ahead Of Christmas",
-          "url": "https://nilepost.co.ug/news/393738/ibanda-steps-up-livestock-disease-control-ahead-of-christmas",
-          "source_id": "bing-world-fmd",
-          "published_at": "2026-12-08T16:01:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "224a1fc7bb1ced658c12d0e382227dc62658c854",
