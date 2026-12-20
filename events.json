@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-20T16:40:14.252Z",
+  "generated_at": "2026-12-20T22:40:15.317Z",
   "items": [
+    {
+      "fingerprint": "2c93fa94478b44643f3f1641b6412c22972340ba",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "Estonia’s pig farmers consider ceasing operations as pork prices drop | News",
+      "url": "https://www.europesays.com/3456926/",
+      "published_at": "2026-12-20T10:56:00.000Z",
+      "created_at": "2026-12-20 22:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "b6161512675be87330bb6a931995ab227b37d908",
       "disease": null,
@@ -1510,22 +1526,6 @@
       "title": "Outbreak of bird flu on Co Cavan commercial poultry farm",
       "url": "https://www.rte.ie/news/ulster/2026/1209/1602344-bird-flu/",
       "published_at": "2026-12-09T08:18:00.000Z",
-      "created_at": "2026-12-09 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "0798ff33354681d6ad2a6c7dc5a50c81d32dbc17",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Bird flu outbreak confirmed in Cavan commercial poultry flock",
-      "url": "https://www.agriland.ie/farming-news/bird-flu-outbreak-confirmed-in-cavan-commercial-poultry-flock/",
-      "published_at": "2026-12-09T08:15:00.000Z",
       "created_at": "2026-12-09 20:40:13",
       "ai_at": null,
       "dup_count": 1
