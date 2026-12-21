@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-20T22:40:15.317Z",
+  "generated_at": "2026-12-21T06:40:14.886Z",
   "items": [
+    {
+      "fingerprint": "dd7d4b676122c5c1cb8d43af9cb96f3df1c12f26",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "Vietnam's Lao Cai targets 20% cut in ASF and bird flu outbreaks under 2027 animal disease plan",
+      "url": "https://www.efeedlink.com/articles/vietnams-lao-cai-targets-20-cut-in-asf-and-bird-flu-outbreaks-under-2027-animal-disease-plan",
+      "published_at": "2026-12-20T16:00:00.000Z",
+      "created_at": "2026-12-21 06:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "2c93fa94478b44643f3f1641b6412c22972340ba",
       "disease": null,
@@ -1510,22 +1526,6 @@
       "title": "Outbreak of bird flu confirmed in commercial poultry flock in Co Cavan",
       "url": "https://www.msn.com/en-ie/news/other/outbreak-of-bird-flu-confirmed-in-commercial-poultry-flock-in-co-cavan/ar-AA2jcoh6",
       "published_at": "2026-12-09T08:48:00.000Z",
-      "created_at": "2026-12-09 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "aa1d5eacc66a835285ec506f63f1015068897b71",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Outbreak of bird flu on Co Cavan commercial poultry farm",
-      "url": "https://www.rte.ie/news/ulster/2026/1209/1602344-bird-flu/",
-      "published_at": "2026-12-09T08:18:00.000Z",
       "created_at": "2026-12-09 20:40:13",
       "ai_at": null,
       "dup_count": 1
