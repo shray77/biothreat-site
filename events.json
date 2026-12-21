@@ -1,7 +1,55 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-21T06:40:14.886Z",
+  "generated_at": "2026-12-21T14:40:15.043Z",
   "items": [
+    {
+      "fingerprint": "a2fc880af7d308034437346d697f4dba0869896c",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "One year on: Spain's ongoing battle against African swine fever",
+      "url": "https://www.agroberichtenbuitenland.nl/actueel/nieuws/2026/12/21/one-year-on-spains-ongoing-battle-against-african-swine-fever",
+      "published_at": "2026-12-21T04:00:00.000Z",
+      "created_at": "2026-12-21 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "5419f2115dd8c3101d4fb0ad38714e4494835db0",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "H5N1 bird flu outbreak in Assam: What are the symptoms, how dangerous is it for humans",
+      "url": "https://www.cnbctv18.com/india/h5n1-bird-flu-outbreak-in-assam-what-are-the-symptoms-how-dangerous-is-it-for-humans-20058188.htm",
+      "published_at": "2026-12-21T01:10:00.000Z",
+      "created_at": "2026-12-21 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "3930ee232a1e3ed5679dd183b6cad528f6d99926",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Hong Kong Suspends Poultry Imports Due to H5N1 Avian Influenza Outbreaks in Europe and the US",
+      "url": "https://www.bastillepost.com/global/article/6476726-hong-kong-suspends-poultry-imports-due-to-h5n1-avian-influenza-outbreaks-in-europe-and-the-us",
+      "published_at": "2026-12-20T21:30:00.000Z",
+      "created_at": "2026-12-21 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "dd7d4b676122c5c1cb8d43af9cb96f3df1c12f26",
       "disease": null,
@@ -1481,54 +1529,6 @@
           "published_at": "2026-12-09T09:50:00.000Z"
         }
       ]
-    },
-    {
-      "fingerprint": "14a95c13954f0e1724e1d666c29d7994676a9f8d",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Local farmer says Cavan bird flu outbreak is “worrying”",
-      "url": "https://www.northernsound.ie/news/local-farmer-says-cavan-bird-flu-outbreak-is-worrying-296117",
-      "published_at": "2026-12-09T09:44:00.000Z",
-      "created_at": "2026-12-09 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "8cd9c574cee63107350c9b4f7bfe990d25331cc9",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Poultry farm on lockdown as first outbreak of avian flu confirmed in Cavan",
-      "url": "https://www.irishtimes.com/ireland/2026/12/09/poultry-farm-on-lockdown-as-first-outbreak-of-avian-flu-confirmed-in-cavan/",
-      "published_at": "2026-12-09T08:48:00.000Z",
-      "created_at": "2026-12-09 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "4a5bf606df4f06a847a8c86713e3e86ffdb07033",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Outbreak of bird flu confirmed in commercial poultry flock in Co Cavan",
-      "url": "https://www.msn.com/en-ie/news/other/outbreak-of-bird-flu-confirmed-in-commercial-poultry-flock-in-co-cavan/ar-AA2jcoh6",
-      "published_at": "2026-12-09T08:48:00.000Z",
-      "created_at": "2026-12-09 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
     }
   ]
 }
