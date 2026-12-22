@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-22T16:40:15.115Z",
+  "generated_at": "2026-12-22T20:40:14.923Z",
   "items": [
     {
       "fingerprint": "3d4713f976e2e350df16fe84341a57e3e83ec315",
@@ -47,6 +47,22 @@
       "url": "https://www.thehindu.com/news/national/kerala/avian-influenza-confirmed-in-chadayamangalam-ban-on-meat-eggs-across-13-local-bodies-as-culling-begins/article71845091.ece",
       "published_at": "2026-12-22T06:06:00.000Z",
       "created_at": "2026-12-22 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "3123e8944653278438c19c8063fa6d139d74de1b",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "Andorra to end lumpy skin disease vaccination on 31 December 2026",
+      "url": "https://www.alto.ad/health/2026/12/andorra-lumpy-skin-disease-vaccination",
+      "published_at": "2026-12-22T06:00:00.000Z",
+      "created_at": "2026-12-22 20:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1516,22 +1532,6 @@
       "title": "Dak Lak remote commune vaccinates livestock after African swine fever outbreak",
       "url": "https://news.laodong.vn/xa-hoi/xa-vung-sau-dak-lak-tiem-phong-cho-dan-vat-nuoi-sau-khi-xuat-hien-o-dich-ta-lon-chau-phi-1815782.ldo",
       "published_at": "2026-12-11T18:09:00.000Z",
-      "created_at": "2026-12-12 10:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "83f7db26554fe0ce1338a92a1073c56ff9ed5845",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Philippines bans pork and poultry imports from six countries over ASF and bird flu outbreaks",
-      "url": "https://www.efeedlink.com/articles/philippines-bans-pork-and-poultry-imports-from-six-countries-over-disease-outbreaks",
-      "published_at": "2026-12-11T13:05:00.000Z",
       "created_at": "2026-12-12 10:40:13",
       "ai_at": null,
       "dup_count": 1
