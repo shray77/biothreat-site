@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-22T00:40:16.459Z",
+  "generated_at": "2026-12-22T06:40:14.335Z",
   "items": [
+    {
+      "fingerprint": "8808a5e401a2b8058f8723c425d6d517ea7bf475",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Compensation for Lesvos livestock farmers",
+      "url": "https://www.ekathimerini.com/economy/1325201/compensation-for-lesvos-livestock-farmers/",
+      "published_at": "2026-12-21T20:40:00.000Z",
+      "created_at": "2026-12-22 06:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "7c014ccc78974378ef5de387a0da8c7c9cd74591",
       "disease": null,
@@ -35,6 +51,22 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "e346d899823b144db1d66a56fa251fbf387a8d05",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Using Bulk Milk Testing as a Foot and Mouth Disease Outbreak Response Tool",
+      "url": "https://dairybusiness.com/using-bulk-milk-testing-as-a-foot-and-mouth-disease-outbreak-response-tool/",
+      "published_at": "2026-12-21T11:30:00.000Z",
+      "created_at": "2026-12-22 06:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "e7a0c666e03d0120544a8676f6b93d626a84ef30",
       "disease": null,
       "country": null,
@@ -48,13 +80,19 @@
       "published_at": "2026-12-21T10:38:00.000Z",
       "created_at": "2026-12-21 20:40:13",
       "ai_at": null,
-      "dup_count": 2,
+      "dup_count": 3,
       "dups": [
         {
           "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
           "url": "https://www.kpvi.com/news/regional_news/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/article_3fcdf9a5-4092-5e35-adf1-266a6e39f9e1.html",
           "source_id": "bing-world-ai",
           "published_at": "2026-12-21T06:39:00.000Z"
+        },
+        {
+          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
+          "url": "https://www.yahoo.com/news/science/articles/alaska-mixing-zone-potentially-dangerous-143050088.html",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-21T06:30:00.000Z"
         }
       ]
     },
@@ -71,6 +109,22 @@
       "url": "https://www.monitor.co.ug/uganda/news/national/naro-egypt-partner-to-manufacture-shs2-6b-foot-and-mouth-disease-vaccines-11257108",
       "published_at": "2026-12-21T08:00:00.000Z",
       "created_at": "2026-12-21 20:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "64e6021e570b40f1eb53a5f42302bec208fe77a3",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Manipur: Farmer body bans broiler imports amid H5N1 outbreak in Assam",
+      "url": "https://nenow.in/north-east-news/manipur/manipur-farmer-body-bans-broiler-imports-amid-h5n1-outbreak-in-assam.html",
+      "published_at": "2026-12-21T07:49:00.000Z",
+      "created_at": "2026-12-22 06:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1479,62 +1533,6 @@
       "url": "https://www.gazetteherald.co.uk/news/26805207.second-bird-flu-outbreak-confirmed-near-northallerton/",
       "published_at": "2026-12-10T01:21:00.000Z",
       "created_at": "2026-12-11 10:40:13",
-      "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Second bird flu outbreak confirmed near Northallerton",
-          "url": "https://www.yorkpress.co.uk/news/26805207.second-bird-flu-outbreak-confirmed-near-northallerton/",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-10T01:21:00.000Z"
-        }
-      ]
-    },
-    {
-      "fingerprint": "0079d459bceab1b2586c617e8427e81cc94dc218",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Ibanda steps up livestock disease control ahead of Christmas",
-      "url": "https://www.msn.com/en-xl/africa/top-stories/ibanda-steps-up-livestock-disease-control-ahead-of-christmas/ar-AA2jfTGg",
-      "published_at": "2026-12-10T00:38:06.000Z",
-      "created_at": "2026-12-10 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "224a1fc7bb1ced658c12d0e382227dc62658c854",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Uganda: Ibanda Steps Up Livestock Disease Control Ahead of Christmas",
-      "url": "https://allafrica.com/stories/202612100243.html",
-      "published_at": "2026-12-10T00:37:00.000Z",
-      "created_at": "2026-12-10 12:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "d6fa0c507c407f5ca2c0d7bd074a0869c6b791b6",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Bird flu detected at Chattogram government farm, over 1,000 chickens culled",
-      "url": "https://www.tbsnews.net/bangladesh/health/bird-flu-detected-chattogram-government-farm-over-1000-chickens-culled-1629526",
-      "published_at": "2026-12-09T23:10:00.000Z",
-      "created_at": "2026-12-10 16:40:13",
       "ai_at": null,
       "dup_count": 1
     }
