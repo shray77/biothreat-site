@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-23T14:40:14.386Z",
+  "generated_at": "2026-12-23T22:40:14.262Z",
   "items": [
+    {
+      "fingerprint": "7dcf168bca69a722a050dcffca5dc4eb0df04ce0",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Avian influenza in Kollam: 1,435 birds culled on day one",
+      "url": "https://www.thehindu.com/news/national/kerala/avian-influenza-in-kollam-1435-birds-culled-on-day-one/article71848938.ece",
+      "published_at": "2026-12-23T06:35:00.000Z",
+      "created_at": "2026-12-23 22:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "84fbe147752c782d29a8e97d8a25c6a74f0bbf73",
       "disease": null,
@@ -1509,22 +1525,6 @@
       "url": "https://economist.com.na/fnb-namibia-pledges-n2-million-to-bolster-foot-and-mouth-disease-response/",
       "published_at": "2026-12-13T16:00:00.000Z",
       "created_at": "2026-12-14 18:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "b2a5ffbd40ddc6c4c59a8cd2e6444de5e06ff894",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Vietnam's Thanh Hoa culls 604 pigs as ASF spreads to five villages in Tan Thanh commune",
-      "url": "https://www.efeedlink.com/articles/vietnams-thanh-hoa-culls-604-pigs-as-asf-spreads-to-five-villages-in-tan-thanh-commune",
-      "published_at": "2026-12-13T16:00:00.000Z",
-      "created_at": "2026-12-14 06:40:13",
       "ai_at": null,
       "dup_count": 1
     }
