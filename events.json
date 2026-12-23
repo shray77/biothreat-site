@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-23T02:40:14.714Z",
+  "generated_at": "2026-12-23T08:40:15.739Z",
   "items": [
     {
       "fingerprint": "2f6a57340c2f03b5c6a3b91deeb3b67197bb62ef",
@@ -371,6 +371,30 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "a29126ab04cbfffacee37206494b554548d38316",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Uganda begins construction of first foot-and-mouth disease vaccine plant",
+      "url": "https://english.news.cn/africa//20261221/1b1a7d2a65f34c90a5957b7ef03ac656/c.html",
+      "published_at": "2026-12-21T14:43:00.000Z",
+      "created_at": "2026-12-23 08:40:14",
+      "ai_at": null,
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "Uganda begins construction of first foot-and-mouth disease vaccine plant",
+          "url": "https://english.news.cn/20261221/e10724daa80540d083e3eb392117ad7a/c.html",
+          "source_id": "bing-world-fmd",
+          "published_at": "2026-12-21T00:43:00.000Z"
+        }
+      ]
+    },
+    {
       "fingerprint": "7c014ccc78974378ef5de387a0da8c7c9cd74591",
       "disease": null,
       "country": null,
@@ -541,22 +565,6 @@
       "url": "https://www.cnbctv18.com/india/h5n1-bird-flu-outbreak-in-assam-what-are-the-symptoms-how-dangerous-is-it-for-humans-20058188.htm",
       "published_at": "2026-12-21T01:10:00.000Z",
       "created_at": "2026-12-21 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "a86762153f54a30a4991c6fd1fee3e3ae1bb3fc0",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Uganda begins construction of first foot-and-mouth disease vaccine plant",
-      "url": "https://english.news.cn/20261221/e10724daa80540d083e3eb392117ad7a/c.html",
-      "published_at": "2026-12-21T00:43:00.000Z",
-      "created_at": "2026-12-21 20:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1502,15 +1510,7 @@
       "published_at": "2026-12-13T05:21:34.000Z",
       "created_at": "2026-12-13 20:40:13",
       "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "PHL lifts ban on UK beef after mad cow outbreak contained",
-          "url": "https://www.msn.com/en-ph/news/other/phl-lifts-ban-on-uk-beef-after-mad-cow-outbreak-contained/ar-AA2jrMKO",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-13T05:21:34.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "95802be3767b9567e5b5169224f127212ace40fe",
