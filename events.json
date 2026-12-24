@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-24T06:40:15.674Z",
+  "generated_at": "2026-12-24T08:40:15.018Z",
   "items": [
+    {
+      "fingerprint": "e441fd0fb89cd744beccde3136c73561343bf020",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "Multiple animal health threats face SA heading into 2027",
+      "url": "https://www.farmersweekly.co.za/agri-news/south-africa/multiple-animal-health-threats-face-sa-heading-into-2027/",
+      "published_at": "2026-12-23T21:00:00.000Z",
+      "created_at": "2026-12-24 08:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "bd49656c658b9f9bd515810d5cf72fd7fde06cb2",
       "disease": null,
@@ -1509,22 +1525,6 @@
       "url": "https://groundup.org.za/article/no-end-to-makhanda-quarantine-as-foot-and-mouth-disease-spreads/",
       "published_at": "2026-12-14T00:01:00.000Z",
       "created_at": "2026-12-17 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "9ad8481b4332c5bcde33c70ffbe6f3a623025d70",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Hong Kong Suspends Poultry Imports Due to H5N1 Avian Influenza Outbreaks in Germany, Poland, and the US.",
-      "url": "https://www.bastillepost.com/global/article/6454628-hong-kong-suspends-poultry-imports-due-to-h5n1-avian-influenza-outbreaks-in-germany-poland-and-the-us",
-      "published_at": "2026-12-13T20:50:00.000Z",
-      "created_at": "2026-12-14 12:40:13",
       "ai_at": null,
       "dup_count": 1
     }
