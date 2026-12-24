@@ -1,7 +1,43 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-24T16:40:14.107Z",
+  "generated_at": "2026-12-24T22:40:14.433Z",
   "items": [
+    {
+      "fingerprint": "215498a7889681c60460e3999963a41bd751c876",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
+      "url": "https://www.adn.com/alaska-news/wildlife/2026/12/24/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/",
+      "published_at": "2026-12-24T10:24:00.000Z",
+      "created_at": "2026-12-24 22:40:13",
+      "ai_at": null,
+      "dup_count": 4,
+      "dups": [
+        {
+          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
+          "url": "https://www.chilkatvalleynews.com/2026/12/21/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-21T10:38:00.000Z"
+        },
+        {
+          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
+          "url": "https://www.kpvi.com/news/regional_news/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/article_3fcdf9a5-4092-5e35-adf1-266a6e39f9e1.html",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-21T06:39:00.000Z"
+        },
+        {
+          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
+          "url": "https://www.yahoo.com/news/science/articles/alaska-mixing-zone-potentially-dangerous-143050088.html",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-21T06:30:00.000Z"
+        }
+      ]
+    },
     {
       "fingerprint": "794d6141c7e6d40fe74a227e1fc0fba226790016",
       "disease": null,
@@ -35,6 +71,38 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "0c80c8b664b32232ecd6e79e2bdbf231c606ec9e",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "DA bans live cattle, buffalo imports from 4 countries",
+      "url": "https://business.inquirer.net/627855/da-bans-live-cattle-buffalo-imports-from-4-countries",
+      "published_at": "2026-12-24T04:02:00.000Z",
+      "created_at": "2026-12-24 22:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "3a0d4e6b680da0c16910bac9704be52dd919b1b9",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "ND Game & Fish Monitoring an Avian Influenza Outbreak",
+      "url": "https://www.newsdakota.com/2026/12/24/nd-game-fish-monitoring-an-avian-influenza-outbreak/",
+      "published_at": "2026-12-24T03:42:00.000Z",
+      "created_at": "2026-12-24 22:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
       "fingerprint": "de49ab8b11dbcadd428cde3d83e2f23213692899",
       "disease": null,
       "country": null,
@@ -63,6 +131,22 @@
       "url": "https://www.thescottishfarmer.co.uk/news/26845447.biggar-bird-flu-restrictions-lifted-avian-outbreak/",
       "published_at": "2026-12-24T02:30:00.000Z",
       "created_at": "2026-12-24 12:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "d3ec627775faf82c1796cbd6dfd0ca219d489fc9",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "Philippines bans buffalo, cattle imports from 4 countries",
+      "url": "https://www.philstar.com/business/2026/12/25/2578933/philippines-bans-buffalo-cattle-imports-4-countries?source=newscura",
+      "published_at": "2026-12-24T02:00:00.000Z",
+      "created_at": "2026-12-24 22:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -633,36 +717,6 @@
       "created_at": "2026-12-22 00:40:14",
       "ai_at": null,
       "dup_count": 1
-    },
-    {
-      "fingerprint": "e7a0c666e03d0120544a8676f6b93d626a84ef30",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
-      "url": "https://www.chilkatvalleynews.com/2026/12/21/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/",
-      "published_at": "2026-12-21T10:38:00.000Z",
-      "created_at": "2026-12-21 20:40:13",
-      "ai_at": null,
-      "dup_count": 3,
-      "dups": [
-        {
-          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
-          "url": "https://www.kpvi.com/news/regional_news/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/article_3fcdf9a5-4092-5e35-adf1-266a6e39f9e1.html",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-21T06:39:00.000Z"
-        },
-        {
-          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
-          "url": "https://www.yahoo.com/news/science/articles/alaska-mixing-zone-potentially-dangerous-143050088.html",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-21T06:30:00.000Z"
-        }
-      ]
     },
     {
       "fingerprint": "80730b8f141cfdd28d4099a850bc84814735b6c9",
@@ -1461,70 +1515,6 @@
       "url": "https://news.tuoitre.vn/over-13400-pigs-infected-with-african-swine-fever-in-ho-chi-minh-city-up-more-than-fivefold-year-on-year-103261215172453613.htm",
       "published_at": "2026-12-14T20:11:00.000Z",
       "created_at": "2026-12-15 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "66cce44e5f5a0494b02dbfa181cd97c03b961da4",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "Sabah’s bearded pig sightings plunge 97pc as African swine fever takes its toll, says WWF Malaysia",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/15/sabahs-bearded-pig-sightings-plunge-97pc-as-african-swine-fever-takes-its-toll-says-wwf-malaysia/247272",
-      "published_at": "2026-12-14T17:45:00.000Z",
-      "created_at": "2026-12-15 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "cbf402cc3aef3c4f194ec93c4d1b8d7bb14fe6a3",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "FMD Disrupts Farmers’ Christmas Trade and Spillovers",
-      "url": "https://www.thevillager.com.na/national/2026/fmd-disrupts-farmers-christmas-trade-and-spillovers/",
-      "published_at": "2026-12-14T16:00:00.000Z",
-      "created_at": "2026-12-20 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "630152dd1fb419ed4c5f2594f1347ffec3940388",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "State makes swift response to Avian Influenza",
-      "url": "https://www.timesobserver.com/news/local-news/2026/12/state-makes-swift-response-to-avian-influenza/",
-      "published_at": "2026-12-14T16:00:00.000Z",
-      "created_at": "2026-12-15 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "20c9519052b4f0bc0a885cd55aa33e39c80d14e6",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
-      "url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/",
-      "published_at": "2026-12-14T14:32:00.000Z",
-      "created_at": "2026-12-15 00:40:13",
       "ai_at": null,
       "dup_count": 1
     }
