@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-25T20:40:14.526Z",
+  "generated_at": "2026-12-25T22:40:14.406Z",
   "items": [
+    {
+      "fingerprint": "02f2e19711bc8134c23b13ec97b9807e567434c8",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "H5N1 outbreak strikes 250,000-chicken farm in northeastern Germany",
+      "url": "https://thepeninsulaqatar.com/article/25/12/2026/h5n1-outbreak-strikes-250000-chicken-farm-in-northeastern-germany",
+      "published_at": "2026-12-25T12:29:00.000Z",
+      "created_at": "2026-12-25 22:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "e56c34e22392aa118ff9d191a3c92ab618bf6b29",
       "disease": null,
@@ -35,7 +51,23 @@
       "dup_count": 1
     },
     {
-      "fingerprint": "056b3d9264d2dd1e8d0e9352db3a88f83c7b6f43",
+      "fingerprint": "2c420fec17a9412d03531bb1e6790d94b98f68db",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird flu outbreak triggers new rules at LA poultry markets",
+      "url": "https://www.usatoday.com/story/news/state/california/los-angeles/2026/12/25/los-angeles-county-bird-flu-restrictions-live-poultry-markets-sales-public-health-order/93377865007/",
+      "published_at": "2026-12-25T04:17:00.000Z",
+      "created_at": "2026-12-25 22:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "5d027140dda2297d7eb57e190d3ad6217fda3b70",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -44,11 +76,19 @@
       "ai_summary": null,
       "source_id": "bing-world-ai",
       "title": "H5N1 outbreak prompts cull of 250,000 chickens in Germany",
-      "url": "http://www.chinaview.cn/20261225/6f2bf882d2544347b8948e17af5bdee9/c.html",
+      "url": "https://english.news.cn/20261225/6f2bf882d2544347b8948e17af5bdee9/c.html",
       "published_at": "2026-12-25T01:42:00.000Z",
-      "created_at": "2026-12-25 16:40:13",
+      "created_at": "2026-12-25 22:40:13",
       "ai_at": null,
-      "dup_count": 1
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "H5N1 outbreak prompts cull of 250,000 chickens in Germany",
+          "url": "http://www.chinaview.cn/20261225/6f2bf882d2544347b8948e17af5bdee9/c.html",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-25T01:42:00.000Z"
+        }
+      ]
     },
     {
       "fingerprint": "8a24e648ee74c8e94f46cbc9e7cfdbbdb2eff48a",
@@ -1459,54 +1499,6 @@
       "url": "https://www.manilatimes.net/2026/12/16/business/top-business/da-restricts-animal-imports-from-6-countries-over-disease-outbreaks/2491040",
       "published_at": "2026-12-15T16:00:00.000Z",
       "created_at": "2026-12-16 02:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "78290454c3639915cf08a50ce9a28b6a92a53f5a",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "DA restricts animal imports from 6 countries over disease outbreaks",
-      "url": "https://www.manilatimes.net/2026/12/16/business/top-business/da-restricts-animal-imports-from-6-countries-over-disease-outbreaks/2491040",
-      "published_at": "2026-12-15T16:00:00.000Z",
-      "created_at": "2026-12-16 02:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "2c12210e4d5756ff7989efd6422db4ef0e15de44",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "African swine fever threatens Texas pigs, from farms to feral hogs",
-      "url": "https://agrilifetoday.tamu.edu/2026/12/15/african-swine-fever-threatens-texas-pigs-from-farms-to-feral-hogs/",
-      "published_at": "2026-12-15T14:17:00.000Z",
-      "created_at": "2026-12-16 02:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "aee4832044510ff6eaf88d283713682086819afa",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Zoetis offers 2 New World screwworm medications amid outbreak threatening livestock",
-      "url": "https://finance.yahoo.com/video/zoetis-offers-2-world-screwworm-220450113.html",
-      "published_at": "2026-12-15T14:04:00.000Z",
-      "created_at": "2026-12-16 20:40:13",
       "ai_at": null,
       "dup_count": 1
     }
