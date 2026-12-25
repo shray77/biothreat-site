@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-25T04:40:13.996Z",
+  "generated_at": "2026-12-25T16:40:14.064Z",
   "items": [
+    {
+      "fingerprint": "056b3d9264d2dd1e8d0e9352db3a88f83c7b6f43",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "H5N1 outbreak prompts cull of 250,000 chickens in Germany",
+      "url": "http://www.chinaview.cn/20261225/6f2bf882d2544347b8948e17af5bdee9/c.html",
+      "published_at": "2026-12-25T01:42:00.000Z",
+      "created_at": "2026-12-25 16:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "8a24e648ee74c8e94f46cbc9e7cfdbbdb2eff48a",
       "disease": null,
@@ -1490,22 +1506,6 @@
       "title": "SA’s beef export ambitions hinge on closing biosecurity gap",
       "url": "https://www.dailymaverick.co.za/article/2026-12-15-sas-beef-export-ambitions-hinge-on-closing-biosecurity-gap/",
       "published_at": "2026-12-15T11:30:00.000Z",
-      "created_at": "2026-12-15 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "64ba22f663c237025444b475648ad7aad9c2940e",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Elephant Seal Tours Return to A&#241;o Nuevo Following Bird Flu Outbreak",
-      "url": "https://tpgonlinedaily.com/elephant-seal-tours-return-to-ano-nuevo-following-bird-flu-outbreak/",
-      "published_at": "2026-12-15T10:14:00.000Z",
       "created_at": "2026-12-15 20:40:13",
       "ai_at": null,
       "dup_count": 1
