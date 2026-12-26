@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-25T22:40:14.406Z",
+  "generated_at": "2026-12-26T02:40:14.940Z",
   "items": [
+    {
+      "fingerprint": "2c44c755faa59ae7266b9dd7baac654c0ba20461",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Bird Flu Map Shows Latest Outbreak Locations as LA County Issues Advice",
+      "url": "https://www.newsweek.com/bird-flu-map-shows-latest-outbreak-locations-as-la-county-issues-advice-12873976",
+      "published_at": "2026-12-25T13:35:00.000Z",
+      "created_at": "2026-12-26 02:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "02f2e19711bc8134c23b13ec97b9807e567434c8",
       "disease": null,
@@ -1483,22 +1499,6 @@
       "url": "https://vietnamnews.vn/society/1806648/seasonal-patterns-of-infectious-diseases-weaken-raising-risk-of-localised-overlapping-outbreaks.html",
       "published_at": "2026-12-15T16:00:00.000Z",
       "created_at": "2026-12-17 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "b2e4f275f24479a8b158808e1ca3b0810cc60705",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "DA restricts animal imports from 6 countries over disease outbreaks",
-      "url": "https://www.manilatimes.net/2026/12/16/business/top-business/da-restricts-animal-imports-from-6-countries-over-disease-outbreaks/2491040",
-      "published_at": "2026-12-15T16:00:00.000Z",
-      "created_at": "2026-12-16 02:40:13",
       "ai_at": null,
       "dup_count": 1
     }
