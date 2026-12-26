@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-26T02:40:14.940Z",
+  "generated_at": "2026-12-26T04:40:13.999Z",
   "items": [
+    {
+      "fingerprint": "55fab3855c11393a6642d37ccc88a300905ff53d",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "Lumpy skin disease in Indian cattle: How the virus spread and what vaccination did",
+      "url": "https://www.msn.com/en-in/news/other/lumpy-skin-disease-in-indian-cattle-how-the-virus-spread-and-what-vaccination-did/ar-AA2klLQF",
+      "published_at": "2026-12-25T16:00:00.000Z",
+      "created_at": "2026-12-26 04:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "2c44c755faa59ae7266b9dd7baac654c0ba20461",
       "disease": null,
@@ -1483,22 +1499,6 @@
       "url": "https://www.namibiansun.com/mw-main/standard-bank-gives-n1m-to-fmd-fund-NMH023412-3015-28885",
       "published_at": "2026-12-15T16:05:00.000Z",
       "created_at": "2026-12-16 02:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "b5bf4ee392e1fb60849f27770bee8a41a773c09c",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Seasonal patterns of infectious diseases weaken, raising risk of localised overlapping outbreaks",
-      "url": "https://vietnamnews.vn/society/1806648/seasonal-patterns-of-infectious-diseases-weaken-raising-risk-of-localised-overlapping-outbreaks.html",
-      "published_at": "2026-12-15T16:00:00.000Z",
-      "created_at": "2026-12-17 14:40:13",
       "ai_at": null,
       "dup_count": 1
     }
