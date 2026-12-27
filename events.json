@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-27T06:40:14.225Z",
+  "generated_at": "2026-12-27T22:40:14.063Z",
   "items": [
+    {
+      "fingerprint": "e38e9f8d95b7f1725df5991ff29cd2139f8852d9",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "ASF continues to bleed Nagaland’s piggery sector; over 15,200 pigs lost in 2025–26",
+      "url": "https://www.morungexpress.com/asf-continues-to-bleed-nagalands-piggery-sector-over-15200-pigs-lost-in-202526",
+      "published_at": "2026-12-27T09:02:00.000Z",
+      "created_at": "2026-12-27 22:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "4a97cbbf15f04dfa57a36bb12d32424d0c2515d9",
       "disease": null,
@@ -1481,22 +1497,6 @@
       "url": "https://www.nationalhogfarmer.com/livestock-management/texas-prepares-for-african-swine-fever-from-farms-to-feral-hogs",
       "published_at": "2026-12-16T04:53:00.000Z",
       "created_at": "2026-12-16 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "e827e0db2eb8072ce93b12d57604eb21362e3c88",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-lsd",
-      "title": "Iranian scientists developed six-valent vaccine against foot-and-mouth disease",
-      "url": "https://en.abna24.com/news/1902301/Iranian-scientists-developed-six-valent-vaccine-against-foot-and-mouth",
-      "published_at": "2026-12-16T02:24:00.000Z",
-      "created_at": "2026-12-25 04:40:13",
       "ai_at": null,
       "dup_count": 1
     }
