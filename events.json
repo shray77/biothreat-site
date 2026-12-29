@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-29T02:40:13.948Z",
+  "generated_at": "2026-12-29T08:40:14.501Z",
   "items": [
+    {
+      "fingerprint": "bb2c92c31a21e0296ac390bbf5692730daef0730",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Foot-and-Mouth Disease Spreads, Prompting Cancellation of North Chungcheong New Year's Eve Bell-Ringing Ceremony",
+      "url": "https://www.kmib.co.kr/en/article/20261229500735",
+      "published_at": "2026-12-28T16:36:00.000Z",
+      "created_at": "2026-12-29 08:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "3a0a408e70e21b87d573a4c20bd48f4b24fa9140",
       "disease": null,
@@ -1471,22 +1487,6 @@
       "url": "https://www.newschannel6now.com/2026/12/17/african-swine-fever-threatens-state-pigs-hogs-population-texas-am-facilities-are-prepared-testing/",
       "published_at": "2026-12-17T13:58:00.000Z",
       "created_at": "2026-12-18 00:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "7f9f3a293f39475b0785adac2a76857cb74ca2b3",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Foot-and-Mouth Disease Hits Pig Farms in Cheongju, Chungju After 3 Years and 7 Months",
-      "url": "https://www.kmib.co.kr/en/article/20261218500166",
-      "published_at": "2026-12-17T13:37:00.000Z",
-      "created_at": "2026-12-18 06:40:14",
       "ai_at": null,
       "dup_count": 1
     }
