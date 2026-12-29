@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-28T22:40:14.220Z",
+  "generated_at": "2026-12-29T02:40:13.948Z",
   "items": [
     {
       "fingerprint": "3a0a408e70e21b87d573a4c20bd48f4b24fa9140",
@@ -67,6 +67,48 @@
       "dup_count": 1
     },
     {
+      "fingerprint": "2ec93e0d1f65084952c47f65126836b10e6584e0",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
+      "url": "https://missoulacurrent.com/alaska-avian-influenza/",
+      "published_at": "2026-12-28T05:59:00.000Z",
+      "created_at": "2026-12-29 02:40:13",
+      "ai_at": null,
+      "dup_count": 5,
+      "dups": [
+        {
+          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
+          "url": "https://www.adn.com/alaska-news/wildlife/2026/12/24/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-24T10:24:00.000Z"
+        },
+        {
+          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
+          "url": "https://www.chilkatvalleynews.com/2026/12/21/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-21T10:38:00.000Z"
+        },
+        {
+          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
+          "url": "https://www.kpvi.com/news/regional_news/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/article_3fcdf9a5-4092-5e35-adf1-266a6e39f9e1.html",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-21T06:39:00.000Z"
+        },
+        {
+          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
+          "url": "https://www.yahoo.com/news/science/articles/alaska-mixing-zone-potentially-dangerous-143050088.html",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-21T06:30:00.000Z"
+        }
+      ]
+    },
+    {
       "fingerprint": "8d8d8fdd0fdd58c2834bb182ab939f5afb57bb77",
       "disease": null,
       "country": null,
@@ -79,6 +121,22 @@
       "url": "https://www.thehindu.com/news/cities/Coimbatore/african-swine-fever-outbreak-among-wild-boar-population-confirmed-in-the-nilgiris/article71865253.ece",
       "published_at": "2026-12-28T05:58:00.000Z",
       "created_at": "2026-12-28 22:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "a704b59defc2aa9b5dcff465875b2b32c15a23fd",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Food Inspection Agency deems Abbotsford poultry site free of avian influenza",
+      "url": "https://pentictonwesternnews.com/2026/12/28/food-inspection-agency-deems-abbotsford-poultry-site-free-of-avian-influenza/",
+      "published_at": "2026-12-28T04:10:00.000Z",
+      "created_at": "2026-12-29 02:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -309,42 +367,6 @@
           "url": "https://www.philstar.com/business/2026/12/25/2578933/philippines-bans-buffalo-cattle-imports-4-countries?source=newscura",
           "source_id": "bing-world-lsd",
           "published_at": "2026-12-24T02:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "fingerprint": "215498a7889681c60460e3999963a41bd751c876",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
-      "url": "https://www.adn.com/alaska-news/wildlife/2026/12/24/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/",
-      "published_at": "2026-12-24T10:24:00.000Z",
-      "created_at": "2026-12-24 22:40:13",
-      "ai_at": null,
-      "dup_count": 4,
-      "dups": [
-        {
-          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
-          "url": "https://www.chilkatvalleynews.com/2026/12/21/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-21T10:38:00.000Z"
-        },
-        {
-          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
-          "url": "https://www.kpvi.com/news/regional_news/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/article_3fcdf9a5-4092-5e35-adf1-266a6e39f9e1.html",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-21T06:39:00.000Z"
-        },
-        {
-          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
-          "url": "https://www.yahoo.com/news/science/articles/alaska-mixing-zone-potentially-dangerous-143050088.html",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-21T06:30:00.000Z"
         }
       ]
     },
@@ -1465,38 +1487,6 @@
       "url": "https://www.kmib.co.kr/en/article/20261218500166",
       "published_at": "2026-12-17T13:37:00.000Z",
       "created_at": "2026-12-18 06:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "e6d55c9f75b6571ef320d13d40025f8b4d4efbca",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Lesvos Foot-And-Mouth Quarantine End Date Keeps Shifting",
-      "url": "https://www.tovima.com/society/lesvos-foot-and-mouth-quarantine-end-date-keeps-shifting/",
-      "published_at": "2026-12-17T08:30:00.000Z",
-      "created_at": "2026-12-17 20:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "8a413f33751c4ef5f45269fac480d5b700732a84",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Disillusioned Lesvos farmers face a bleak livestock future",
-      "url": "https://www.ekathimerini.com/economy/1324600/disillusioned-lesvos-farmers-face-a-bleak-livestock-future/",
-      "published_at": "2026-12-17T08:23:00.000Z",
-      "created_at": "2026-12-17 20:40:13",
       "ai_at": null,
       "dup_count": 1
     }
