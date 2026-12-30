@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-30T04:40:17.651Z",
+  "generated_at": "2026-12-30T06:40:14.529Z",
   "items": [
+    {
+      "fingerprint": "56fdeefb7d684cae6a0b374aa82d7b012c1ec1ab",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "South Korea's North Chungcheong halts livestock movements as FMD outbreaks reach 32 nationwide in 2026",
+      "url": "https://www.efeedlink.com/articles/south-koreas-north-chungcheong-halts-livestock-movements-as-fmd-outbreaks-reach-32-nationwide-in-2026",
+      "published_at": "2026-12-29T16:00:00.000Z",
+      "created_at": "2026-12-30 06:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "d205ec7ed0b1a1fee654b9ebf99f4f7311cb1107",
       "disease": null,
@@ -1486,22 +1502,6 @@
       "title": "Estonia's pig farmers consider ceasing operations as pork prices drop",
       "url": "https://news.err.ee/1610230136/estonia-s-pig-farmers-consider-ceasing-operations-as-pork-prices-drop",
       "published_at": "2026-12-20T05:04:00.000Z",
-      "created_at": "2026-12-20 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "fc8155c86642b00ce7257f4997e8135e963a2245",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Farmer Focus: Bird flu outbreak worrying close to home",
-      "url": "https://www.fwi.co.uk/livestock/livestock-farmer-focus/farmer-focus-bird-flu-outbreak-worrying-close-to-home",
-      "published_at": "2026-12-19T16:00:00.000Z",
       "created_at": "2026-12-20 16:40:13",
       "ai_at": null,
       "dup_count": 1
