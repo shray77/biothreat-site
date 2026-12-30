@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-30T12:40:15.734Z",
+  "generated_at": "2026-12-30T18:40:16.835Z",
   "items": [
+    {
+      "fingerprint": "f199168609fe2621ec82269d991ad02901cc2e3f",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "DA starts P1.6-billion push in rebuilding hog industry",
+      "url": "https://tribune.net.ph/2026/12/30/da-starts-p16-billion-push-in-rebuilding-hog-industry",
+      "published_at": "2026-12-30T01:23:00.000Z",
+      "created_at": "2026-12-30 18:40:15",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "eb69f54f8863f47656e64d36d691e6235db9abba",
       "disease": null,
@@ -1494,22 +1510,6 @@
       "title": "H5N1 bird flu outbreak in Assam: What are the symptoms, how dangerous is it for humans",
       "url": "https://www.cnbctv18.com/india/h5n1-bird-flu-outbreak-in-assam-what-are-the-symptoms-how-dangerous-is-it-for-humans-20058188.htm",
       "published_at": "2026-12-21T01:10:00.000Z",
-      "created_at": "2026-12-21 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "3930ee232a1e3ed5679dd183b6cad528f6d99926",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Hong Kong Suspends Poultry Imports Due to H5N1 Avian Influenza Outbreaks in Europe and the US",
-      "url": "https://www.bastillepost.com/global/article/6476726-hong-kong-suspends-poultry-imports-due-to-h5n1-avian-influenza-outbreaks-in-europe-and-the-us",
-      "published_at": "2026-12-20T21:30:00.000Z",
       "created_at": "2026-12-21 14:40:13",
       "ai_at": null,
       "dup_count": 1
