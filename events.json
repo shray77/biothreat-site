@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-30T02:40:14.569Z",
+  "generated_at": "2026-12-30T04:40:17.651Z",
   "items": [
     {
       "fingerprint": "d205ec7ed0b1a1fee654b9ebf99f4f7311cb1107",
@@ -15,6 +15,22 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/bird-flu-outbreak-change-cal-001009271.html",
       "published_at": "2026-12-29T16:00:00.000Z",
       "created_at": "2026-12-30 02:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "943f0544980290774ccc586cff3f90044a5acad3",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-lsd",
+      "title": "Over 19.25 Lakh Cattle Vaccinated Against Lumpy Skin Disease in Jammu Kashmir: Centre",
+      "url": "https://kashmirlife.net/over-19-25-lakh-cattle-vaccinated-against-lumpy-skin-disease-in-jammu-kashmir-centre-467810/",
+      "published_at": "2026-12-29T13:50:00.000Z",
+      "created_at": "2026-12-30 04:40:15",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1487,22 +1503,6 @@
       "url": "https://www.fwi.co.uk/livestock/livestock-farmer-focus/farmer-focus-bird-flu-outbreak-worrying-close-to-home",
       "published_at": "2026-12-19T16:00:00.000Z",
       "created_at": "2026-12-20 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "4fcd878565bed16290d0564d3365040126eafd56",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Avian influenza at Indian wetlands: How outbreaks happen and are traced",
-      "url": "https://www.msn.com/en-in/news/other/avian-influenza-at-indian-wetlands-how-outbreaks-happen-and-are-traced/ar-AA2jX4Lx",
-      "published_at": "2026-12-19T16:00:00.000Z",
-      "created_at": "2026-12-20 06:40:13",
       "ai_at": null,
       "dup_count": 1
     }
