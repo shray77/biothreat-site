@@ -1,7 +1,39 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-31T04:40:15.032Z",
+  "generated_at": "2026-12-31T10:40:14.431Z",
   "items": [
+    {
+      "fingerprint": "3c5b8b60e011b237c2c6230b3b7137c48036aa59",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "South Korea's South Gyeongsang orders cleaning and disinfection of all 542 pig farms as FMD outbreaks reach 32",
+      "url": "https://www.efeedlink.com/articles/south-koreas-south-gyeongsang-orders-cleaning-and-disinfection-of-all-542-pig-farms-as-fmd-outbreaks-reach-32",
+      "published_at": "2026-12-30T16:00:00.000Z",
+      "created_at": "2026-12-31 10:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "efcc04a8ca434393659b1c2bb92c2ed35d8c1ed0",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "South Korea's South Gyeongsang orders cleaning and disinfection of all 542 pig farms as FMD outbreaks reach 32",
+      "url": "https://www.efeedlink.com/articles/south-koreas-south-gyeongsang-orders-cleaning-and-disinfection-of-all-542-pig-farms-as-fmd-outbreaks-reach-32",
+      "published_at": "2026-12-30T16:00:00.000Z",
+      "created_at": "2026-12-31 10:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "a2d0037de11ec126043e06aa8c1716ce795ccc74",
       "disease": null,
@@ -496,7 +528,7 @@
       "published_at": "2026-12-28T05:59:00.000Z",
       "created_at": "2026-12-29 02:40:13",
       "ai_at": null,
-      "dup_count": 4,
+      "dup_count": 3,
       "dups": [
         {
           "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
@@ -509,12 +541,6 @@
           "url": "https://www.chilkatvalleynews.com/2026/12/21/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/",
           "source_id": "bing-world-ai",
           "published_at": "2026-12-21T10:38:00.000Z"
-        },
-        {
-          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
-          "url": "https://www.kpvi.com/news/regional_news/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/article_3fcdf9a5-4092-5e35-adf1-266a6e39f9e1.html",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-21T06:39:00.000Z"
         }
       ]
     },
@@ -1512,22 +1538,6 @@
       "title": "ASF outbreak triggers village lockdowns in Cagayan, Cotabato",
       "url": "https://newsinfo.inquirer.net/2361367/asf-outbreak-triggers-village-lockdowns-in-cagayan-cotabato",
       "published_at": "2026-12-21T07:19:00.000Z",
-      "created_at": "2026-12-22 00:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "d2506d17d561bb840226e0983e484a5480752fe0",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Game and Fish Monitoring Avian Influenza Outbreak",
-      "url": "https://kfgo.com/2026/12/21/game-and-fish-monitoring-avian-influenza-outbreak/",
-      "published_at": "2026-12-21T06:57:00.000Z",
       "created_at": "2026-12-22 00:40:14",
       "ai_at": null,
       "dup_count": 1
