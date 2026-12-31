@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-30T22:40:15.892Z",
+  "generated_at": "2026-12-31T04:40:15.032Z",
   "items": [
+    {
+      "fingerprint": "a2d0037de11ec126043e06aa8c1716ce795ccc74",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Ministry of Agriculture confirms tenth bird flu outbreak in France since August in commercial farm",
+      "url": "https://pravdareport.com/news/world/178746-france-avian-influenza-outbreak-cull/",
+      "published_at": "2026-12-30T15:44:00.000Z",
+      "created_at": "2026-12-31 04:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "ca2a03475667c19c437f7ecb01a878541e694181",
       "disease": null,
@@ -31,6 +47,38 @@
       "url": "https://www.theportugalnews.com/news/2026-12-30/bird-flu-outbreaks-in-portugal-continue-to-rise/1138319",
       "published_at": "2026-12-30T09:33:00.000Z",
       "created_at": "2026-12-30 22:40:14",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "9bcbf1e0eb8100d06086a52bbac7a2b1bd9568ac",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-asf",
+      "title": "EU ends year with fresh animal disease outbreaks",
+      "url": "https://www.rapporteur.com/news/eu-ends-year-with-fresh-animal-disease-outbreaks/",
+      "published_at": "2026-12-30T05:56:00.000Z",
+      "created_at": "2026-12-31 04:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "48948949f8d20f5e1c461bc1f38b896d32084c1d",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "EU ends year with fresh animal disease outbreaks",
+      "url": "https://www.rapporteur.com/news/eu-ends-year-with-fresh-animal-disease-outbreaks/",
+      "published_at": "2026-12-30T05:56:00.000Z",
+      "created_at": "2026-12-31 04:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -448,7 +496,7 @@
       "published_at": "2026-12-28T05:59:00.000Z",
       "created_at": "2026-12-29 02:40:13",
       "ai_at": null,
-      "dup_count": 5,
+      "dup_count": 4,
       "dups": [
         {
           "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
@@ -467,12 +515,6 @@
           "url": "https://www.kpvi.com/news/regional_news/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/article_3fcdf9a5-4092-5e35-adf1-266a6e39f9e1.html",
           "source_id": "bing-world-ai",
           "published_at": "2026-12-21T06:39:00.000Z"
-        },
-        {
-          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
-          "url": "https://www.yahoo.com/news/science/articles/alaska-mixing-zone-potentially-dangerous-143050088.html",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-21T06:30:00.000Z"
         }
       ]
     },
@@ -1487,38 +1529,6 @@
       "url": "https://kfgo.com/2026/12/21/game-and-fish-monitoring-avian-influenza-outbreak/",
       "published_at": "2026-12-21T06:57:00.000Z",
       "created_at": "2026-12-22 00:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "a2fc880af7d308034437346d697f4dba0869896c",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-asf",
-      "title": "One year on: Spain's ongoing battle against African swine fever",
-      "url": "https://www.agroberichtenbuitenland.nl/actueel/nieuws/2026/12/21/one-year-on-spains-ongoing-battle-against-african-swine-fever",
-      "published_at": "2026-12-21T04:00:00.000Z",
-      "created_at": "2026-12-21 14:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "d7dd6c7a2d2006e56c2df07aaa65140d59c7eceb",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "Hungary confirms H5N1 bird flu outbreak at duck farm",
-      "url": "https://english.news.cn/20261222/ebb5483bbd1141fd9a4f09a09afbcb09/c.html",
-      "published_at": "2026-12-21T02:45:00.000Z",
-      "created_at": "2026-12-21 20:40:13",
       "ai_at": null,
       "dup_count": 1
     }
