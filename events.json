@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2027-01-01T00:40:14.893Z",
+  "generated_at": "2027-01-01T08:40:14.707Z",
   "items": [
+    {
+      "fingerprint": "1d27947b69c645dc0f6b321ef1f3663948527f86",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "USDA makes emergency loans available to Wisconsin farmers affected by avian influenza",
+      "url": "https://www.businessnorth.com/around_the_region/usda-makes-emergency-loans-available-to-wisconsin-farmers-affected-by-avian-influenza/article_f8b3a174-222e-4acc-8f27-dc744420fbd2.html",
+      "published_at": "2026-12-31T13:44:00.000Z",
+      "created_at": "2027-01-01 08:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "ac0ac5b3ab70efe11fd4ca2b2ceb99da57f14e10",
       "disease": null,
@@ -576,19 +592,13 @@
       "published_at": "2026-12-28T05:59:00.000Z",
       "created_at": "2026-12-29 02:40:13",
       "ai_at": null,
-      "dup_count": 3,
+      "dup_count": 2,
       "dups": [
         {
           "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
           "url": "https://www.adn.com/alaska-news/wildlife/2026/12/24/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/",
           "source_id": "bing-world-ai",
           "published_at": "2026-12-24T10:24:00.000Z"
-        },
-        {
-          "title": "Alaska is a mixing zone for potentially dangerous strains of avian influenza",
-          "url": "https://www.chilkatvalleynews.com/2026/12/21/alaska-is-a-mixing-zone-for-potentially-dangerous-strains-of-avian-influenza/",
-          "source_id": "bing-world-ai",
-          "published_at": "2026-12-21T10:38:00.000Z"
         }
       ]
     },
