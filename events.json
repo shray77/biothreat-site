@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2026-12-31T18:40:14.588Z",
+  "generated_at": "2027-01-01T00:40:14.893Z",
   "items": [
     {
       "fingerprint": "ac0ac5b3ab70efe11fd4ca2b2ceb99da57f14e10",
@@ -31,6 +31,22 @@
       "url": "https://www.thehindu.com/news/national/kerala/wild-birds-not-solely-to-blame-for-recurring-avian-influenza-outbreaks-in-keralam/article71876626.ece",
       "published_at": "2026-12-31T06:07:00.000Z",
       "created_at": "2026-12-31 18:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
+    {
+      "fingerprint": "167d03e616936415d91eacb72761cab91b813ec6",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "SA surpasses 90% cattle vaccination milestone in foot-and-mouth disease fight",
+      "url": "https://www.africaninsider.com/business/sa-surpasses-90-cattle-vaccination-milestone-in-foot-and-mouth-disease-fight/",
+      "published_at": "2026-12-31T06:00:00.000Z",
+      "created_at": "2027-01-01 00:40:13",
       "ai_at": null,
       "dup_count": 1
     },
@@ -1523,22 +1539,6 @@
       "url": "https://www.jamestownsun.com/news/local/nd-game-and-fish-monitoring-avian-flu-outbreak",
       "published_at": "2026-12-21T14:22:00.000Z",
       "created_at": "2026-12-22 00:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "80730b8f141cfdd28d4099a850bc84814735b6c9",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "NARO, Egypt partner to manufacture Shs2.6b foot-and-mouth disease vaccines",
-      "url": "https://www.monitor.co.ug/uganda/news/national/naro-egypt-partner-to-manufacture-shs2-6b-foot-and-mouth-disease-vaccines-11257108",
-      "published_at": "2026-12-21T08:00:00.000Z",
-      "created_at": "2026-12-21 20:40:13",
       "ai_at": null,
       "dup_count": 1
     }
