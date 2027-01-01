@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2027-01-01T08:40:14.707Z",
+  "generated_at": "2027-01-01T14:40:14.522Z",
   "items": [
+    {
+      "fingerprint": "67fe7946668337e97b257e401ee5dbe4ed4f45be",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-fmd",
+      "title": "Egypt delivers 3m livestock vaccine doses to Uganda",
+      "url": "https://egyptian-gazette.com/egypt/egypt-delivers-3m-livestock-vaccine-doses-to-uganda/",
+      "published_at": "2027-01-01T04:28:00.000Z",
+      "created_at": "2027-01-01 14:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "1d27947b69c645dc0f6b321ef1f3663948527f86",
       "disease": null,
@@ -1350,15 +1366,7 @@
       "published_at": "2026-12-22T03:09:00.000Z",
       "created_at": "2026-12-22 22:40:13",
       "ai_at": null,
-      "dup_count": 2,
-      "dups": [
-        {
-          "title": "Using Bulk Milk Testing as a Foot and Mouth Disease Outbreak Response Tool",
-          "url": "https://dairybusiness.com/using-bulk-milk-testing-as-a-foot-and-mouth-disease-outbreak-response-tool/",
-          "source_id": "bing-world-fmd",
-          "published_at": "2026-12-21T11:30:00.000Z"
-        }
-      ]
+      "dup_count": 1
     },
     {
       "fingerprint": "50017a14727bd311d93020396182500a37d63407",
