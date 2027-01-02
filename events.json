@@ -1,6 +1,6 @@
 {
   "service": "biothreat",
-  "generated_at": "2027-01-02T00:40:14.658Z",
+  "generated_at": "2027-01-02T06:40:13.948Z",
   "items": [
     {
       "fingerprint": "d01c2152c4a6a441dc009e9394f3706e80593d41",
@@ -368,7 +368,15 @@
       "published_at": "2026-12-29T09:51:00.000Z",
       "created_at": "2026-12-30 02:40:13",
       "ai_at": null,
-      "dup_count": 1
+      "dup_count": 2,
+      "dups": [
+        {
+          "title": "France loses bird flu-free status with new farm outbreak",
+          "url": "https://kelo.com/2026/12/29/france-loses-bird-flu-free-status-with-new-farm-outbreak/",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-29T03:51:00.000Z"
+        }
+      ]
     },
     {
       "fingerprint": "171573222e7b5612a0e6bb85b3f4ccce42062d02",
@@ -1541,22 +1549,6 @@
       "url": "https://ugandaradionetwork.com/s/uganda-breaks-ground-for-first-foot-and-mouth-disease-vaccine-factory/",
       "published_at": "2026-12-21T16:00:00.000Z",
       "created_at": "2026-12-22 16:40:13",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "a29126ab04cbfffacee37206494b554548d38316",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Uganda begins construction of first foot-and-mouth disease vaccine plant",
-      "url": "https://english.news.cn/africa//20261221/1b1a7d2a65f34c90a5957b7ef03ac656/c.html",
-      "published_at": "2026-12-21T14:43:00.000Z",
-      "created_at": "2026-12-23 08:40:14",
       "ai_at": null,
       "dup_count": 1
     }
