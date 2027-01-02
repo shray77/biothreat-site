@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2027-01-01T20:40:14.116Z",
+  "generated_at": "2027-01-02T00:40:14.658Z",
   "items": [
+    {
+      "fingerprint": "d01c2152c4a6a441dc009e9394f3706e80593d41",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "14,776 birds culled after bird flu outbreak in Kozhikode",
+      "url": "https://www.msn.com/en-in/money/general/14-776-birds-culled-after-bird-flu-outbreak-in-kozhikode/ar-AA2kM7rc",
+      "published_at": "2027-01-01T13:17:00.000Z",
+      "created_at": "2027-01-02 00:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "67fe7946668337e97b257e401ee5dbe4ed4f45be",
       "disease": null,
@@ -1541,22 +1557,6 @@
       "url": "https://english.news.cn/africa//20261221/1b1a7d2a65f34c90a5957b7ef03ac656/c.html",
       "published_at": "2026-12-21T14:43:00.000Z",
       "created_at": "2026-12-23 08:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "7c014ccc78974378ef5de387a0da8c7c9cd74591",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-ai",
-      "title": "North Dakota Game and Fish monitoring outbreak of avian influenza",
-      "url": "https://news.prairiepublic.org/local-news/2026-12-21/north-dakota-game-and-fish-monitoring-outbreak-of-avian-influenza",
-      "published_at": "2026-12-21T14:42:00.000Z",
-      "created_at": "2026-12-22 00:40:14",
       "ai_at": null,
       "dup_count": 1
     }
