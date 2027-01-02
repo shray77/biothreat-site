@@ -1,7 +1,23 @@
 {
   "service": "biothreat",
-  "generated_at": "2027-01-02T06:40:13.948Z",
+  "generated_at": "2027-01-02T18:40:15.347Z",
   "items": [
+    {
+      "fingerprint": "270cb454571149b2cff2cf28ace34969b3b86bd2",
+      "disease": null,
+      "country": null,
+      "distance_km": null,
+      "level": null,
+      "verdict": null,
+      "ai_summary": null,
+      "source_id": "bing-world-ai",
+      "title": "Recurring bird flu outbreaks in Keralam call for targeted approach, strengthening of One Health platforms",
+      "url": "https://www.thehindu.com/news/national/kerala/recurring-bird-flu-outbreaks-in-keralam-call-for-targeted-approach-strengthening-of-one-health-platforms/article71883568.ece",
+      "published_at": "2027-01-02T06:36:00.000Z",
+      "created_at": "2027-01-02 18:40:13",
+      "ai_at": null,
+      "dup_count": 1
+    },
     {
       "fingerprint": "d01c2152c4a6a441dc009e9394f3706e80593d41",
       "disease": null,
@@ -355,7 +371,7 @@
       "dup_count": 1
     },
     {
-      "fingerprint": "901beab4b0e24a5bfea4c08d54c99c046e18abd1",
+      "fingerprint": "c8ba2551acac6911f23673a5a4a1da1ec13389c9",
       "disease": null,
       "country": null,
       "distance_km": null,
@@ -364,12 +380,18 @@
       "ai_summary": null,
       "source_id": "bing-world-ai",
       "title": "France loses bird flu-free status with new farm outbreak",
-      "url": "https://www.aol.com/articles/france-loses-bird-flu-free-175144000.html",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/france-loses-bird-flu-free-status-with-new-farm-outbreak-2026-12-29/",
       "published_at": "2026-12-29T09:51:00.000Z",
-      "created_at": "2026-12-30 02:40:13",
+      "created_at": "2027-01-02 18:40:13",
       "ai_at": null,
-      "dup_count": 2,
+      "dup_count": 3,
       "dups": [
+        {
+          "title": "France loses bird flu-free status with new farm outbreak",
+          "url": "https://www.aol.com/articles/france-loses-bird-flu-free-175144000.html",
+          "source_id": "bing-world-ai",
+          "published_at": "2026-12-29T09:51:00.000Z"
+        },
         {
           "title": "France loses bird flu-free status with new farm outbreak",
           "url": "https://kelo.com/2026/12/29/france-loses-bird-flu-free-status-with-new-farm-outbreak/",
@@ -1517,38 +1539,6 @@
       "url": "https://www.bastillepost.com/global/article/6479687-hong-kong-suspends-poultry-imports-amid-avian-influenza-outbreaks-in-europe",
       "published_at": "2026-12-21T19:41:00.000Z",
       "created_at": "2026-12-22 12:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "340036526626267332e2245404a391648b4a7514",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Dak Lak has 623 dengue fever outbreaks, many areas at very high risk",
-      "url": "https://news.laodong.vn/suc-khoe/dak-lak-co-623-o-dich-sot-xuat-huyet-nhieu-dia-ban-nguy-co-rat-cao-1821005.ldo",
-      "published_at": "2026-12-21T16:28:00.000Z",
-      "created_at": "2026-12-22 12:40:14",
-      "ai_at": null,
-      "dup_count": 1
-    },
-    {
-      "fingerprint": "1233f8a881b9f0eb10fac26067cc52d84a01a2b2",
-      "disease": null,
-      "country": null,
-      "distance_km": null,
-      "level": null,
-      "verdict": null,
-      "ai_summary": null,
-      "source_id": "bing-world-fmd",
-      "title": "Uganda Breaks Ground for First Foot-and-Mouth Disease Vaccine Factory",
-      "url": "https://ugandaradionetwork.com/s/uganda-breaks-ground-for-first-foot-and-mouth-disease-vaccine-factory/",
-      "published_at": "2026-12-21T16:00:00.000Z",
-      "created_at": "2026-12-22 16:40:13",
       "ai_at": null,
       "dup_count": 1
     }
